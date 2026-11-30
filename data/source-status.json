@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-11-29T10:16:34.017Z",
+  "generatedAt": "2026-11-30T11:29:32.283Z",
   "sources": {
     "douban": {
-      "live": 1,
-      "cached": 109,
+      "live": 0,
+      "cached": 110,
       "unavailable": 124,
       "estimated": 0,
       "total": 234
     },
     "mtime": {
-      "live": 57,
+      "live": 58,
       "cached": 0,
-      "unavailable": 177,
-      "estimated": 12,
+      "unavailable": 176,
+      "estimated": 13,
       "total": 234
     },
     "maoyan": {
-      "live": 85,
+      "live": 86,
       "cached": 1,
-      "unavailable": 148,
+      "unavailable": 147,
       "estimated": 0,
       "total": 234
     },
     "taopiaopiao": {
-      "live": 34,
-      "cached": 37,
+      "live": 0,
+      "cached": 71,
       "unavailable": 163,
       "estimated": 0,
       "total": 234
