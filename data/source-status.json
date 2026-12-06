@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:37:21.757Z",
+  "generatedAt": "2026-12-06T10:17:15.032Z",
   "sources": {
     "douban": {
       "live": 4,
@@ -23,16 +23,16 @@
       "total": 244
     },
     "taopiaopiao": {
-      "live": 33,
-      "cached": 39,
+      "live": 32,
+      "cached": 40,
       "unavailable": 172,
       "estimated": 0,
       "total": 244
     }
   },
   "catalog": {
-    "current": 89,
-    "archived": 155,
+    "current": 85,
+    "archived": 159,
     "autoDiscovered": 235,
     "total": 244
   }
