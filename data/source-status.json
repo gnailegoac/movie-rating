@@ -1,39 +1,39 @@
 {
-  "generatedAt": "2026-12-07T11:28:09.513Z",
+  "generatedAt": "2026-12-08T13:08:00.511Z",
   "sources": {
     "douban": {
       "live": 1,
-      "cached": 116,
-      "unavailable": 128,
+      "cached": 117,
+      "unavailable": 132,
       "estimated": 0,
-      "total": 245
+      "total": 250
     },
     "mtime": {
-      "live": 59,
+      "live": 60,
       "cached": 0,
-      "unavailable": 186,
-      "estimated": 13,
-      "total": 245
+      "unavailable": 190,
+      "estimated": 14,
+      "total": 250
     },
     "maoyan": {
       "live": 88,
       "cached": 1,
-      "unavailable": 156,
+      "unavailable": 161,
       "estimated": 0,
-      "total": 245
+      "total": 250
     },
     "taopiaopiao": {
-      "live": 32,
-      "cached": 40,
-      "unavailable": 173,
+      "live": 30,
+      "cached": 42,
+      "unavailable": 178,
       "estimated": 0,
-      "total": 245
+      "total": 250
     }
   },
   "catalog": {
-    "current": 87,
-    "archived": 158,
-    "autoDiscovered": 236,
-    "total": 245
+    "current": 88,
+    "archived": 162,
+    "autoDiscovered": 241,
+    "total": 250
   }
 }
