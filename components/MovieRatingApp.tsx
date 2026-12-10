@@ -132,7 +132,7 @@ function ScoreRing({ score, label = "映鉴校准分" }: { score: number | null;
 
 export default function MovieRatingApp({ dataset }: { dataset: Dataset }) {
   const [query, setQuery] = useState("");
-  const [filter, setFilter] = useState("all");
+  const [filter, setFilter] = useState("current");
   const [sort, setSort] = useState("composite");
   const [selectedId, setSelectedId] = useState(dataset.movies[0]?.id ?? "");
   const [weights, setWeights] = useState<Weights>({ ...dataset.defaultWeights });
