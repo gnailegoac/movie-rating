@@ -41,7 +41,7 @@ type Movie = {
   editorial: string;
   palette: string[];
   motif: string;
-  catalogStatus: "current" | "archived";
+  catalogStatus: "current" | "limited" | "archived";
   autoDiscovered?: boolean;
   cachedComposite: number | null;
   ratings: Record<Platform, Rating>;
@@ -60,7 +60,8 @@ type Dataset = {
     zLimit: number;
     platforms: Record<Platform, { count: number; mean: number; standardDeviation: number }>;
   };
-  catalogStatus: { current: number; archived: number; autoDiscovered: number; total: number };
+  catalogStatus: { current: number; limited: number; archived: number; autoDiscovered: number; total: number };
+  screeningSource?: { date?: string; url: string; status: "live" | "cached" | "unavailable" };
   sourceStatus?: Record<Platform, { live: number; cached: number; unavailable: number; estimated?: number; total: number }>;
   movies: Movie[];
 };
@@ -76,11 +77,14 @@ const PLATFORM_META: Record<Platform, { name: string; short: string; color: stri
 const FILTERS = [
   { id: "all", label: "全部" },
   { id: "current", label: "正在上映" },
+  { id: "limited", label: "其他放映" },
   { id: "archived", label: "历史归档" },
   { id: "high", label: "综合 9.0+" },
   { id: "animation", label: "动画" },
   { id: "documentary", label: "纪录片" },
 ];
+
+const CATALOG_LABEL = { current: "正在上映", limited: "其他放映", archived: "历史归档" };
 
 function formatDate(value: string) {
   return new Intl.DateTimeFormat("zh-CN", { year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date(value));
@@ -162,6 +166,7 @@ export default function MovieRatingApp({ dataset }: { dataset: Dataset }) {
           .toLocaleLowerCase("zh-CN");
         if (search && !haystack.includes(search)) return false;
         if (filter === "current" && movie.catalogStatus !== "current") return false;
+        if (filter === "limited" && movie.catalogStatus !== "limited") return false;
         if (filter === "archived" && movie.catalogStatus !== "archived") return false;
         if (filter === "high" && (movie.composite ?? 0) < 9) return false;
         if (filter === "animation" && !movie.genres.includes("动画")) return false;
@@ -245,7 +250,8 @@ export default function MovieRatingApp({ dataset }: { dataset: Dataset }) {
               </select>
             </label>
           </div>
-          <div className="catalog-heading"><span>共 {ranked.length} 部 · 在映 {dataset.catalogStatus.current}</span><span>校准综合分 / 10</span></div>
+          <div className="catalog-heading" title="本站将全国当日排片占比至少 0.1%、非点映和非特别活动的影片列为常规在映；其他放映单独列出。"><span>共 {ranked.length} 部 · 常规在映 {dataset.catalogStatus.current}</span><span>校准综合分 / 10</span></div>
+          <p className="screening-note">常规在映：全国排片占比 ≥0.1%，不含点映及特别展映。{dataset.screeningSource && <a href={dataset.screeningSource.url} target="_blank" rel="noreferrer">排片依据{dataset.screeningSource.date ? ` · ${dataset.screeningSource.date}` : ""}</a>}</p>
           <div className="movie-list">
             {ranked.map((movie, index) => (
               <button key={movie.id} type="button" className={`movie-row ${selected?.id === movie.id ? "is-selected" : ""}`} onClick={() => setSelectedId(movie.id)}>
@@ -253,7 +259,7 @@ export default function MovieRatingApp({ dataset }: { dataset: Dataset }) {
                 <Poster movie={movie} compact />
                 <span className="row-copy">
                   <strong>{movie.title}</strong>
-                  <small>{movie.catalogStatus === "current" ? "在映" : "归档"} · {movie.year} · {movie.genres.slice(0, 2).join(" / ")}</small>
+                  <small>{CATALOG_LABEL[movie.catalogStatus]} · {movie.year} · {movie.genres.slice(0, 2).join(" / ")}</small>
                   <span>{movie.director} 导演</span>
                 </span>
                 <span className="row-score">{movie.composite?.toFixed(1) ?? "—"}<small>映鉴</small></span>
@@ -271,7 +277,7 @@ export default function MovieRatingApp({ dataset }: { dataset: Dataset }) {
               <div className="detail-lead">
                 <Poster movie={selected} />
                 <div className="detail-headline">
-                  <div className="detail-kicker"><span>{selected.catalogStatus === "current" ? "正在上映" : "历史归档"} · 中国上映 {formatDate(selected.releaseDateChina)}</span><span>{selected.region}</span></div>
+                  <div className="detail-kicker"><span>{CATALOG_LABEL[selected.catalogStatus]} · 中国上映 {formatDate(selected.releaseDateChina)}</span><span>{selected.region}</span></div>
                   <h2>{selected.title}</h2>
                   <p className="english-title">{selected.englishTitle}</p>
                   <div className="tag-row">{selected.genres.map((genre) => <span key={genre}>{genre}</span>)}<span>{selected.runtimeMinutes} 分钟</span></div>

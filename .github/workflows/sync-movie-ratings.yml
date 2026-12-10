@@ -7,6 +7,8 @@ on:
       - "data/ratings-source.json"
       - "lib/ratings.js"
       - "lib/movie-match.js"
+      - "lib/theatrical-status.js"
+      - "scripts/sync-screenings.mjs"
       - "scripts/sync-ratings.mjs"
       - "scripts/validate-ratings.mjs"
       - ".github/workflows/sync-movie-ratings.yml"

@@ -59,6 +59,8 @@ button { color: inherit; }
 .sort-select { display: flex; align-items: center; gap: 7px; color: var(--muted); font-size: 10px; white-space: nowrap; }
 .sort-select select { max-width: 95px; border: 0; outline: 0; background: transparent; font-size: 10px; }
 .catalog-heading { display: flex; justify-content: space-between; padding: 18px 24px 12px 0; color: var(--muted); font-size: 9px; letter-spacing: .11em; }
+.screening-note { margin: 0 24px 12px 0; color: var(--muted); font-size: 10px; line-height: 1.7; }
+.screening-note a { display: inline-block; margin-left: 6px; color: inherit; }
 .movie-list { padding-right: 24px; }
 .movie-row { width: 100%; display: grid; grid-template-columns: 26px 58px minmax(0,1fr) auto; align-items: center; gap: 14px; padding: 14px 10px 14px 0; border: 0; border-top: 1px solid var(--line); background: transparent; text-align: left; cursor: pointer; transition: background .2s, padding .2s; }
 .movie-row:hover, .movie-row.is-selected { margin-left: -12px; padding-left: 12px; background: rgba(255,255,255,.42); }

@@ -1,13 +1,14 @@
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { PLATFORMS, calculateComposite, calculateCoverage, hasRatingAnchor } from "../lib/ratings.js";
+import { applyTheatricalStatus, summarizeCatalog } from "../lib/theatrical-status.js";
 
 const path = new URL("../data/movies.json", import.meta.url);
 const dataset = JSON.parse(await readFile(path, "utf8"));
 const ids = new Set();
 const platforms = PLATFORMS;
 const validStatuses = new Set(["live", "cached", "unavailable"]);
-const validCatalogStatuses = new Set(["current", "archived"]);
+const validCatalogStatuses = new Set(["current", "limited", "archived"]);
 
 assert.equal(dataset.schemaVersion, 1, "Unsupported dataset schema");
 assert.ok(Array.isArray(dataset.movies) && dataset.movies.length > 0, "No movies found");
@@ -49,7 +50,13 @@ for (const movie of dataset.movies) {
   }
 }
 
-assert.equal(dataset.catalogStatus?.current + dataset.catalogStatus?.archived, dataset.movies.length, "Catalog status totals do not reconcile");
+assert.deepEqual(dataset.catalogStatus, summarizeCatalog(dataset.movies), "Catalog counts are stale");
+assert.ok(dataset.screeningSource, "Missing national screening evidence");
+const classified = applyTheatricalStatus(dataset.movies, dataset.screeningSource);
+for (const movie of classified) {
+  const original = dataset.movies.find((item) => item.id === movie.id);
+  assert.equal(original.catalogStatus, movie.catalogStatus, `${movie.id} screening eligibility is stale`);
+}
 assert.equal(dataset.catalogStatus?.total, dataset.movies.length, "Catalog total is stale");
 assert.equal(dataset.catalogStatus?.autoDiscovered, dataset.movies.filter((movie) => movie.autoDiscovered).length, "Auto-discovery count is stale");
 

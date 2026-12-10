@@ -1,5 +1,6 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { selectDiscoveryCards } from "../lib/movie-discovery.js";
+import { applyTheatricalStatus, fetchScreeningSnapshot, summarizeCatalog } from "../lib/theatrical-status.js";
 import { estimateMtimeSubitemRating } from "../lib/mtime-rating.js";
 import { PLATFORMS, calculateCalibration, calculateComposite } from "../lib/ratings.js";
 import { selectDoubanCandidate, selectMtimeCandidate } from "../lib/movie-match.js";
@@ -633,7 +634,8 @@ if (!Array.isArray(dataset.movies) || dataset.movies.length === 0) {
 
 const seen = new Set();
 const calibration = calculateCalibration(dataset.movies);
-const movies = dataset.movies.map((movie) => {
+const screeningSource = await fetchScreeningSnapshot(previous?.screeningSource);
+const movies = applyTheatricalStatus(dataset.movies, screeningSource).map((movie) => {
   if (!movie.id || seen.has(movie.id)) throw new Error(`Duplicate or missing movie id: ${movie.id}`);
   seen.add(movie.id);
   for (const platform of PLATFORMS) {
@@ -656,16 +658,11 @@ const sourceStatus = Object.fromEntries(PLATFORMS.map((platform) => {
     total: movies.length,
   }];
 }));
-const catalogStatus = {
-  current: movies.filter((movie) => movie.catalogStatus === "current").length,
-  archived: movies.filter((movie) => movie.catalogStatus === "archived").length,
-  autoDiscovered: movies.filter((movie) => movie.autoDiscovered).length,
-  total: movies.length,
-};
+const catalogStatus = summarizeCatalog(movies);
 
-dataset = { ...dataset, calibration, sourceStatus, catalogStatus, movies };
+dataset = { ...dataset, calibration, sourceStatus, catalogStatus, screeningSource, movies };
 await writeFile(outputPath, `${JSON.stringify(dataset, null, 2)}\n`, "utf8");
-await writeFile(statusPath, `${JSON.stringify({ generatedAt: attemptedAt, sources: sourceStatus, catalog: catalogStatus }, null, 2)}\n`, "utf8");
+await writeFile(statusPath, `${JSON.stringify({ generatedAt: attemptedAt, sources: sourceStatus, catalog: catalogStatus, screeningSource: { ...screeningSource, entries: undefined } }, null, 2)}\n`, "utf8");
 
 const summary = PLATFORMS.map((platform) => `${platform} ${sourceStatus[platform].live}/${movies.length}`).join(", ");
-console.log(`Wrote ${movies.length} movies (${catalogStatus.current} current, ${catalogStatus.archived} archived) to ${outputPath.pathname}; live sources: ${summary}`);
+console.log(`Wrote ${movies.length} movies (${catalogStatus.current} regular, ${catalogStatus.limited} other screenings, ${catalogStatus.archived} archived) to ${outputPath.pathname}; live sources: ${summary}`);

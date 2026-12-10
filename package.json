@@ -10,6 +10,7 @@
     "build": "vite build",
     "preview": "vite preview",
     "sync:ratings": "node scripts/sync-ratings.mjs",
+    "sync:screenings": "node scripts/sync-screenings.mjs",
     "validate:ratings": "node scripts/validate-ratings.mjs",
     "test": "npm run validate:ratings && npm run build && node --test tests/*.test.mjs"
   },

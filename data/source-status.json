@@ -31,9 +31,18 @@
     }
   },
   "catalog": {
-    "current": 91,
-    "archived": 159,
+    "current": 34,
+    "limited": 83,
+    "archived": 133,
     "autoDiscovered": 241,
     "total": 250
+  },
+  "screeningSource": {
+    "url": "https://zgdypf.zgdypw.cn/box",
+    "status": "live",
+    "checkedAt": "2026-12-10T10:11:11.912Z",
+    "updatedAt": "2026-12-10T10:11:12.888Z",
+    "date": "2026-12-10",
+    "minimumSessionSharePercent": 0.1
   }
 }

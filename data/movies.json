@@ -53,7 +53,7 @@
         "#d5aa61"
       ],
       "motif": "别",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-08-27",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -109,7 +109,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1507732",
@@ -138,7 +144,7 @@
         "#db8a50"
       ],
       "motif": "臭",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-12-08",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -190,7 +196,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1542562",
@@ -217,7 +229,7 @@
         "#78b9ae"
       ],
       "motif": "大",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-12-08",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -266,7 +278,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1621795",
@@ -295,7 +313,7 @@
         "#d5aa61"
       ],
       "motif": "倒",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-12-08",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -351,7 +369,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1545208",
@@ -359,7 +383,8 @@
       "year": 2026,
       "platformIds": {
         "maoyan": "1462222",
-        "taopiaopiao": "1545208"
+        "taopiaopiao": "1545208",
+        "boxOffice": "00108642023"
       },
       "englishTitle": "24 FLAVORS",
       "originalYear": 2026,
@@ -378,7 +403,7 @@
         "#78b9ae"
       ],
       "motif": "二",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-21",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -427,7 +452,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.04,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1486999",
@@ -435,7 +466,8 @@
       "year": 2026,
       "platformIds": {
         "maoyan": "1502821",
-        "taopiaopiao": "1486999"
+        "taopiaopiao": "1486999",
+        "boxOffice": "00102612025"
       },
       "englishTitle": "A Song River",
       "originalYear": 2026,
@@ -453,7 +485,7 @@
         "#dc7759"
       ],
       "motif": "凤",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-27",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -502,7 +534,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1436069",
@@ -512,7 +550,8 @@
         "maoyan": "1474442",
         "taopiaopiao": "1436069",
         "douban": "36011202",
-        "mtime": "272554"
+        "mtime": "272554",
+        "boxOffice": "05102130026"
       },
       "englishTitle": "Avengers: Doomsday",
       "originalYear": 2026,
@@ -532,7 +571,7 @@
         "#dc8f9e"
       ],
       "motif": "复",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-12-04",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -588,7 +627,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "preview"
+      }
     },
     {
       "id": "taopiaopiao-1544063",
@@ -597,7 +642,8 @@
       "platformIds": {
         "maoyan": "1533018",
         "taopiaopiao": "1544063",
-        "douban": "37505711"
+        "douban": "37505711",
+        "boxOffice": "00103092025"
       },
       "englishTitle": "GUYANWU",
       "originalYear": 2025,
@@ -615,7 +661,7 @@
         "#db8a50"
       ],
       "motif": "顾",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-25",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -667,7 +713,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.08,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1613512",
@@ -676,7 +728,8 @@
       "platformIds": {
         "maoyan": "1489685",
         "taopiaopiao": "1613512",
-        "douban": "39020568"
+        "douban": "39020568",
+        "boxOffice": "00100630026"
       },
       "englishTitle": "DARK OLD HOUSE",
       "originalYear": 2026,
@@ -747,7 +800,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.19,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1544070",
@@ -756,7 +815,8 @@
       "platformIds": {
         "maoyan": "1533022",
         "taopiaopiao": "1544070",
-        "douban": "37407445"
+        "douban": "37407445",
+        "boxOffice": "00101040026"
       },
       "englishTitle": "The Red-Clothed Bride",
       "originalYear": 2026,
@@ -776,7 +836,7 @@
         "#dc8f9e"
       ],
       "motif": "红",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-12-08",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -828,7 +888,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.06,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1653209",
@@ -857,7 +923,7 @@
         "#db8a50"
       ],
       "motif": "灰",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-12-04",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -909,7 +975,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1509568",
@@ -919,7 +991,8 @@
         "maoyan": "1863222",
         "taopiaopiao": "1509568",
         "douban": "39031675",
-        "mtime": "278497"
+        "mtime": "278497",
+        "boxOffice": "00102000026"
       },
       "englishTitle": "KIM CHEOL",
       "originalYear": 2026,
@@ -937,7 +1010,7 @@
         "#dc8f9e"
       ],
       "motif": "金",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-12",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -993,7 +1066,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.06,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1519709",
@@ -1002,7 +1081,8 @@
       "platformIds": {
         "maoyan": "1619582",
         "taopiaopiao": "1519709",
-        "douban": "37297313"
+        "douban": "37297313",
+        "boxOffice": "00101360026"
       },
       "englishTitle": "WHEN MALAN BLOOMS",
       "originalYear": 2026,
@@ -1020,7 +1100,7 @@
         "#dc7759"
       ],
       "motif": "马",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-02",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -1072,7 +1152,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.05,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1507992",
@@ -1080,7 +1166,8 @@
       "year": 2026,
       "platformIds": {
         "maoyan": "1413048",
-        "taopiaopiao": "1507992"
+        "taopiaopiao": "1507992",
+        "boxOffice": "00101662023"
       },
       "englishTitle": "BABY BANGKOK",
       "originalYear": 2026,
@@ -1099,7 +1186,7 @@
         "#78b9ae"
       ],
       "motif": "蔓",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-27",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -1148,7 +1235,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.04,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1664292",
@@ -1157,7 +1250,8 @@
       "platformIds": {
         "maoyan": "1663974",
         "taopiaopiao": "1664292",
-        "douban": "37247440"
+        "douban": "37247440",
+        "boxOffice": "16801910026"
       },
       "englishTitle": "7 Dogs",
       "originalYear": 2025,
@@ -1178,7 +1272,7 @@
         "#d7b66b"
       ],
       "motif": "七",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-21",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -1230,7 +1324,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.01,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1431462",
@@ -1239,7 +1339,8 @@
       "platformIds": {
         "maoyan": "1469922",
         "taopiaopiao": "1431462",
-        "douban": "36171702"
+        "douban": "36171702",
+        "boxOffice": "00103592024"
       },
       "englishTitle": "清气满乾坤",
       "originalYear": 2026,
@@ -1257,7 +1358,7 @@
         "#db8a50"
       ],
       "motif": "清",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-04",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -1309,7 +1410,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.01,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1604206",
@@ -1318,7 +1425,8 @@
       "platformIds": {
         "maoyan": "1335906",
         "taopiaopiao": "1604206",
-        "douban": "35115882"
+        "douban": "35115882",
+        "boxOffice": "00101780026"
       },
       "englishTitle": "IOU",
       "originalYear": 2026,
@@ -1389,7 +1497,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 1.23,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1577268",
@@ -1399,7 +1513,8 @@
         "maoyan": "1595704",
         "taopiaopiao": "1577268",
         "douban": "37509917",
-        "mtime": "278480"
+        "mtime": "278480",
+        "boxOffice": "00100141026"
       },
       "englishTitle": "三星堆：未来往事",
       "originalYear": 2026,
@@ -1418,7 +1533,7 @@
         "#d7b66b"
       ],
       "motif": "三",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-14",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -1474,7 +1589,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1523150",
@@ -1505,7 +1626,7 @@
         "#db8a50"
       ],
       "motif": "沙",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-12-04",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -1561,7 +1682,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1440855",
@@ -1571,7 +1698,8 @@
         "maoyan": "1478862",
         "taopiaopiao": "1440855",
         "douban": "36146246",
-        "mtime": "277500"
+        "mtime": "277500",
+        "boxOffice": "00105632024"
       },
       "englishTitle": "All Quiet at Sunrise",
       "originalYear": 2025,
@@ -1590,7 +1718,7 @@
         "#dc8f9e"
       ],
       "motif": "世",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-27",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -1646,7 +1774,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1576316",
@@ -1656,7 +1790,8 @@
         "maoyan": "1584189",
         "taopiaopiao": "1576316",
         "douban": "37452950",
-        "mtime": "278324"
+        "mtime": "278324",
+        "boxOffice": "00101990026"
       },
       "englishTitle": "HIDDEN LOVE",
       "originalYear": 2026,
@@ -1676,7 +1811,7 @@
         "#78b9ae"
       ],
       "motif": "偷",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-12-04",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -1732,7 +1867,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "preview"
+      }
     },
     {
       "id": "taopiaopiao-1663528",
@@ -1740,7 +1881,8 @@
       "year": 2026,
       "platformIds": {
         "maoyan": "1872517",
-        "taopiaopiao": "1663528"
+        "taopiaopiao": "1663528",
+        "boxOffice": "00103450026"
       },
       "englishTitle": "BREAKTHROUGH OF LAZIKOU",
       "originalYear": 2026,
@@ -1759,7 +1901,7 @@
         "#db8a50"
       ],
       "motif": "突",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-25",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -1808,7 +1950,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.06,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1662509",
@@ -1817,7 +1965,8 @@
       "platformIds": {
         "maoyan": "1873759",
         "taopiaopiao": "1662509",
-        "douban": "39049133"
+        "douban": "39049133",
+        "boxOffice": "00100482026"
       },
       "englishTitle": "Karry Wang’s Concert: The Tide, Endlessly",
       "originalYear": 2026,
@@ -1836,7 +1985,7 @@
         "#d5aa61"
       ],
       "motif": "王",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-12-07",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -1888,7 +2037,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 13.48,
+        "reason": "special-event"
+      }
     },
     {
       "id": "taopiaopiao-1585329",
@@ -1915,7 +2070,7 @@
         "#db8a50"
       ],
       "motif": "我",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-03",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -1967,7 +2122,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1624873",
@@ -1976,7 +2137,8 @@
       "platformIds": {
         "maoyan": "1528455",
         "taopiaopiao": "1624873",
-        "douban": "38230962"
+        "douban": "38230962",
+        "boxOffice": "00105912025"
       },
       "englishTitle": "HOMELAND IN HEART",
       "originalYear": 2026,
@@ -2046,7 +2208,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.15,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1518864",
@@ -2056,7 +2224,8 @@
         "maoyan": "1519941",
         "taopiaopiao": "1518864",
         "douban": "36754344",
-        "mtime": "278498"
+        "mtime": "278498",
+        "boxOffice": "00102022025"
       },
       "englishTitle": "WULONG TOWN",
       "originalYear": 2025,
@@ -2076,7 +2245,7 @@
         "#dc7759"
       ],
       "motif": "乌",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-25",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -2132,7 +2301,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.01,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1392537",
@@ -2141,7 +2316,8 @@
       "platformIds": {
         "maoyan": "1503022",
         "taopiaopiao": "1392537",
-        "douban": "35496649"
+        "douban": "35496649",
+        "boxOffice": "00104562024"
       },
       "englishTitle": "MONKEY KING",
       "originalYear": 2026,
@@ -2214,7 +2390,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 2.64,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1663341",
@@ -2223,7 +2405,8 @@
       "platformIds": {
         "maoyan": "1216378",
         "taopiaopiao": "1663341",
-        "douban": "27661975"
+        "douban": "27661975",
+        "boxOffice": "00101722024"
       },
       "englishTitle": "LUCKY TO MEET YOU",
       "originalYear": 2026,
@@ -2242,7 +2425,7 @@
         "#d5aa61"
       ],
       "motif": "像",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-25",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -2294,7 +2477,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.01,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1424142",
@@ -2321,7 +2510,7 @@
         "#dc7759"
       ],
       "motif": "小",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-12-05",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -2373,7 +2562,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1436811",
@@ -2382,7 +2577,8 @@
       "platformIds": {
         "maoyan": "1484929",
         "taopiaopiao": "1436811",
-        "douban": "36098322"
+        "douban": "36098322",
+        "boxOffice": "00106022025"
       },
       "englishTitle": "CYBLOCK",
       "originalYear": 2026,
@@ -2401,7 +2597,7 @@
         "#d7b66b"
       ],
       "motif": "循",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-19",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -2453,7 +2649,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.02,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1509642",
@@ -2463,7 +2665,8 @@
         "maoyan": "1505603",
         "taopiaopiao": "1509642",
         "mtime": "278186",
-        "douban": "37295707"
+        "douban": "37295707",
+        "boxOffice": "00103422025"
       },
       "englishTitle": "Puruo Gangri",
       "originalYear": 2025,
@@ -2481,7 +2684,7 @@
         "#d7b66b"
       ],
       "motif": "遥",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-09-30",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -2537,7 +2740,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1582201",
@@ -2545,7 +2754,8 @@
       "year": 2026,
       "platformIds": {
         "maoyan": "1510966",
-        "taopiaopiao": "1582201"
+        "taopiaopiao": "1582201",
+        "boxOffice": "00106172025"
       },
       "englishTitle": "Never Too Late",
       "originalYear": 2026,
@@ -2563,7 +2773,7 @@
         "#78b9ae"
       ],
       "motif": "爷",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-04",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -2612,7 +2822,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.01,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1579225",
@@ -2621,7 +2837,8 @@
       "platformIds": {
         "maoyan": "1599810",
         "taopiaopiao": "1579225",
-        "douban": "37560050"
+        "douban": "37560050",
+        "boxOffice": "00102930026"
       },
       "englishTitle": "THE RED COFFIN OF QIN MANOR",
       "originalYear": 2026,
@@ -2641,7 +2858,7 @@
         "#db8a50"
       ],
       "motif": "阴",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-23",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -2693,7 +2910,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.03,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1555414",
@@ -2703,7 +2926,8 @@
         "maoyan": "1550255",
         "taopiaopiao": "1555414",
         "douban": "37474012",
-        "mtime": "278484"
+        "mtime": "278484",
+        "boxOffice": "00104782025"
       },
       "englishTitle": "Unbound Voices",
       "originalYear": 2026,
@@ -2777,7 +3001,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.13,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1355588",
@@ -2787,7 +3017,8 @@
         "maoyan": "1298998",
         "taopiaopiao": "1355588",
         "douban": "33384223",
-        "mtime": "278500"
+        "mtime": "278500",
+        "boxOffice": "00105022020"
       },
       "englishTitle": "Who Knows",
       "originalYear": 2026,
@@ -2807,7 +3038,7 @@
         "#78b9ae"
       ],
       "motif": "余",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-12-03",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -2863,7 +3094,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.03,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1530316",
@@ -2872,7 +3109,8 @@
       "platformIds": {
         "maoyan": "1528418",
         "taopiaopiao": "1530316",
-        "douban": "39005609"
+        "douban": "39005609",
+        "boxOffice": "00103350026"
       },
       "englishTitle": "A CHILD AT HEART",
       "originalYear": 2026,
@@ -2890,7 +3128,7 @@
         "#db8a50"
       ],
       "motif": "长",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-12-05",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -2942,7 +3180,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1532708",
@@ -2971,7 +3215,7 @@
         "#d5aa61"
       ],
       "motif": "逐",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-23",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -3023,7 +3267,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1631667",
@@ -3099,7 +3349,13 @@
           "statusReason": "2026-2027赛季德国乒乓球甲级联赛及德国杯赛事 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1618695",
@@ -3175,7 +3431,13 @@
           "statusReason": "2026年国家大剧院超现场-原创民族歌剧《映山红》直播活动 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1649842",
@@ -3248,7 +3510,13 @@
           "statusReason": "2026上海市英伦格调：英国经典电影周 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "special-event"
+      }
     },
     {
       "id": "taopiaopiao-1639717",
@@ -3325,7 +3593,13 @@
           "statusReason": "2026中国网球公开赛影院直播活动 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1611717",
@@ -3407,7 +3681,13 @@
           "statusReason": "爸爸咪呀 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1542514",
@@ -3487,7 +3767,13 @@
           "statusReason": "白茶人生 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1659381",
@@ -3496,7 +3782,8 @@
       "platformIds": {
         "maoyan": "1413457",
         "taopiaopiao": "1659381",
-        "douban": "39073366"
+        "douban": "39073366",
+        "boxOffice": "00105882024"
       },
       "englishTitle": "彩色的明天",
       "originalYear": 2026,
@@ -3514,7 +3801,7 @@
         "#d7b66b"
       ],
       "motif": "彩",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-27",
       "lastSeenInTheatersAt": "2026-11-29",
@@ -3567,7 +3854,13 @@
           "statusReason": "彩色的明天 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.01,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1614924",
@@ -3648,7 +3941,13 @@
           "statusReason": "蝉衣 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1555385",
@@ -3728,7 +4027,13 @@
           "statusReason": "成人礼 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1530365",
@@ -3809,7 +4114,13 @@
           "statusReason": "床下有人4 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1552567",
@@ -3818,7 +4129,8 @@
       "platformIds": {
         "maoyan": "1478932",
         "taopiaopiao": "1552567",
-        "douban": "38362649"
+        "douban": "38362649",
+        "boxOffice": "00106212025"
       },
       "englishTitle": "MISSIONS TO THE MOON PART 1",
       "originalYear": 2026,
@@ -3836,7 +4148,7 @@
         "#db8a50"
       ],
       "motif": "登",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-08-18",
       "lastSeenInTheatersAt": "2026-12-07",
@@ -3889,7 +4201,13 @@
           "statusReason": "登月（第一部） is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1556511",
@@ -3970,7 +4288,13 @@
           "statusReason": "碟仙怪谈 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1581754",
@@ -4055,7 +4379,13 @@
           "statusReason": "非凡的你 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1560991",
@@ -4140,7 +4470,13 @@
           "statusReason": "逢生：直面癌症 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1434207",
@@ -4149,7 +4485,8 @@
       "platformIds": {
         "maoyan": "1461207",
         "taopiaopiao": "1434207",
-        "douban": "37659565"
+        "douban": "37659565",
+        "boxOffice": "00103942025"
       },
       "englishTitle": "感恩号·大篷车",
       "originalYear": 2026,
@@ -4167,7 +4504,7 @@
         "#d7b66b"
       ],
       "motif": "感",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-03",
       "lastSeenInTheatersAt": "2026-11-05",
@@ -4220,7 +4557,13 @@
           "statusReason": "感恩号·大篷车 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.01,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1526309",
@@ -4301,7 +4644,13 @@
           "statusReason": "古村迷宅 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1479488",
@@ -4383,7 +4732,13 @@
           "statusReason": "关索岭 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1660346",
@@ -4456,7 +4811,13 @@
           "statusReason": "国家大剧院超现场-莫扎特歌剧《魔笛》影院直播活动 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1648909",
@@ -4530,7 +4891,13 @@
           "statusReason": "国家大剧院超现场&mdash;&mdash;新版中国史诗歌剧《长征》影院直播活动 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1641785",
@@ -4610,7 +4977,13 @@
           "statusReason": "嗨皮哥 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1530155",
@@ -4619,7 +4992,8 @@
       "platformIds": {
         "maoyan": "1303013",
         "taopiaopiao": "1530155",
-        "douban": "37054065"
+        "douban": "37054065",
+        "boxOffice": "00106352025"
       },
       "englishTitle": "RED BOY",
       "originalYear": 2026,
@@ -4641,7 +5015,7 @@
         "#db8a50"
       ],
       "motif": "红",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-09-16",
       "lastSeenInTheatersAt": "2026-10-19",
@@ -4694,7 +5068,13 @@
           "statusReason": "红孩儿火焰山之王 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1382511",
@@ -4770,7 +5150,13 @@
           "statusReason": "红楼二尤（戏曲 京剧） is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1477605",
@@ -4853,7 +5239,13 @@
           "statusReason": "红闪电 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1563755",
@@ -4934,7 +5326,13 @@
           "statusReason": "红鬃烈马（京剧） is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1522643",
@@ -5015,7 +5413,13 @@
           "statusReason": "忽如一夜春风来 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1434118",
@@ -5095,7 +5499,13 @@
           "statusReason": "昏头转向 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1571018",
@@ -5103,7 +5513,8 @@
       "year": 2026,
       "platformIds": {
         "maoyan": "1581840",
-        "taopiaopiao": "1571018"
+        "taopiaopiao": "1571018",
+        "boxOffice": "00102170026"
       },
       "englishTitle": "Blaze Rider",
       "originalYear": 2026,
@@ -5122,7 +5533,7 @@
         "#db8a50"
       ],
       "motif": "⽕",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-02",
       "lastSeenInTheatersAt": "2026-11-03",
@@ -5172,7 +5583,13 @@
           "statusReason": "⽕焰驹（戏曲 秦腔） is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1559063",
@@ -5253,7 +5670,13 @@
           "statusReason": "惊魂迷影 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1642353",
@@ -5334,7 +5757,13 @@
           "statusReason": "惊悚的诞生 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1524133",
@@ -5407,7 +5836,13 @@
           "statusReason": "九江口（戏曲 京剧） is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1521537",
@@ -5487,7 +5922,13 @@
           "statusReason": "喀斯特迷雾 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1566412",
@@ -5496,7 +5937,8 @@
       "platformIds": {
         "maoyan": "1575819",
         "taopiaopiao": "1566412",
-        "douban": "37395367"
+        "douban": "37395367",
+        "boxOffice": "00101160026"
       },
       "englishTitle": "To Our Devoted Teachers",
       "originalYear": 2026,
@@ -5514,7 +5956,7 @@
         "#db8a50"
       ],
       "motif": "老",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-09-05",
       "lastSeenInTheatersAt": "2026-10-30",
@@ -5567,7 +6009,13 @@
           "statusReason": "老师您辛苦了 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.02,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1641788",
@@ -5642,7 +6090,13 @@
           "statusReason": "里克尔&mdash;&mdash;音乐只是个爱好 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1557704",
@@ -5728,7 +6182,13 @@
           "statusReason": "林家宅37号 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1429045",
@@ -5809,7 +6269,13 @@
           "statusReason": "满江红（京剧） is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1580004",
@@ -5819,7 +6285,8 @@
         "maoyan": "1600025",
         "taopiaopiao": "1580004",
         "mtime": "278490",
-        "douban": "37516928"
+        "douban": "37516928",
+        "boxOffice": "00101130026"
       },
       "englishTitle": "Sumpa Kingdom",
       "originalYear": 2026,
@@ -5838,7 +6305,7 @@
         "#dc7759"
       ],
       "motif": "梦",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-02",
       "lastSeenInTheatersAt": "2026-11-29",
@@ -5895,7 +6362,13 @@
           "statusReason": "梦寻苏毗女儿国 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.01,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1621014",
@@ -5976,7 +6449,13 @@
           "statusReason": "谜岛 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1615752",
@@ -6057,7 +6536,13 @@
           "statusReason": "明月照他乡 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1577168",
@@ -6139,7 +6624,13 @@
           "statusReason": "目不转睛 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1546046",
@@ -6148,7 +6639,8 @@
       "platformIds": {
         "maoyan": "1668176",
         "taopiaopiao": "1546046",
-        "douban": "38502416"
+        "douban": "38502416",
+        "boxOffice": "00106342025"
       },
       "englishTitle": "LUCID WATERS AND LUSH MOUNTAINS",
       "originalYear": 2026,
@@ -6166,7 +6658,7 @@
         "#d5aa61"
       ],
       "motif": "那",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-08-18",
       "lastSeenInTheatersAt": "2026-08-21",
@@ -6219,7 +6711,13 @@
           "statusReason": "那山那水 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1639731",
@@ -6228,7 +6726,8 @@
       "platformIds": {
         "maoyan": "1605874",
         "taopiaopiao": "1639731",
-        "douban": "37667170"
+        "douban": "37667170",
+        "boxOffice": "00102920026"
       },
       "englishTitle": "The Legend of a Tofu Maker",
       "originalYear": 2026,
@@ -6247,7 +6746,7 @@
         "#db8a50"
       ],
       "motif": "凝",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-09-11",
       "lastSeenInTheatersAt": "2026-10-27",
@@ -6300,7 +6799,13 @@
           "statusReason": "凝脂手 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1533497",
@@ -6385,7 +6890,13 @@
           "statusReason": "陪你到清晨 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1524915",
@@ -6394,7 +6905,8 @@
       "platformIds": {
         "maoyan": "1525840",
         "taopiaopiao": "1524915",
-        "douban": "37561431"
+        "douban": "37561431",
+        "boxOffice": "00100460026"
       },
       "englishTitle": "Chinese angel",
       "originalYear": 2026,
@@ -6413,7 +6925,7 @@
         "#db8a50"
       ],
       "motif": "平",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-08-27",
       "lastSeenInTheatersAt": "2026-10-27",
@@ -6466,7 +6978,13 @@
           "statusReason": "平安的女儿 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1532702",
@@ -6546,7 +7064,13 @@
           "statusReason": "琴弓师 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1382513",
@@ -6622,7 +7146,13 @@
           "statusReason": "群英会·借东风（戏曲 京剧） is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1563694",
@@ -6707,7 +7237,13 @@
           "statusReason": "山河为证 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1604273",
@@ -6787,7 +7323,13 @@
           "statusReason": "上海女儿 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1341998",
@@ -6869,7 +7411,13 @@
           "statusReason": "神奇画笔之南极王国 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1478489",
@@ -6950,7 +7498,13 @@
           "statusReason": "生死交锋 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1625380",
@@ -7033,7 +7587,13 @@
           "statusReason": "时代宠儿 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1619869",
@@ -7042,7 +7602,8 @@
       "platformIds": {
         "maoyan": "1616851",
         "taopiaopiao": "1619869",
-        "douban": "37659649"
+        "douban": "37659649",
+        "boxOffice": "00100870026"
       },
       "englishTitle": "A PALMFUL OF STARS",
       "originalYear": 2026,
@@ -7060,7 +7621,7 @@
         "#db8a50"
       ],
       "motif": "手",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-29",
       "lastSeenInTheatersAt": "2026-12-03",
@@ -7113,7 +7674,13 @@
           "statusReason": "手捧繁星 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.01,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1432063",
@@ -7189,7 +7756,13 @@
           "statusReason": "水东游 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1382514",
@@ -7263,7 +7836,13 @@
           "statusReason": "四郎探母（戏曲 京剧） is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1378855",
@@ -7339,7 +7918,13 @@
           "statusReason": "天工苏作 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1552524",
@@ -7419,7 +8004,13 @@
           "statusReason": "铁达妮的号 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1521498",
@@ -7428,7 +8019,8 @@
       "platformIds": {
         "maoyan": "1522612",
         "taopiaopiao": "1521498",
-        "douban": "37388212"
+        "douban": "37388212",
+        "boxOffice": "00100232026"
       },
       "englishTitle": "Voy，Boys",
       "originalYear": 2026,
@@ -7449,7 +8041,7 @@
         "#dc8f9e"
       ],
       "motif": "喂",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-08-18",
       "lastSeenInTheatersAt": "2026-12-03",
@@ -7502,7 +8094,13 @@
           "statusReason": "喂喂喂，足球队 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1382515",
@@ -7578,7 +8176,13 @@
           "statusReason": "文姬归汉（戏曲 京剧） is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1574713",
@@ -7588,7 +8192,8 @@
         "maoyan": "1589519",
         "taopiaopiao": "1574713",
         "douban": "37473361",
-        "mtime": "277833"
+        "mtime": "277833",
+        "boxOffice": "00102222024"
       },
       "englishTitle": "MY WORLD WITHOUT ME",
       "originalYear": 2025,
@@ -7608,7 +8213,7 @@
         "#dc7759"
       ],
       "motif": "我",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-25",
       "lastSeenInTheatersAt": "2026-11-27",
@@ -7665,7 +8270,13 @@
           "statusReason": "我的世界没有我 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1575221",
@@ -7748,7 +8359,13 @@
           "statusReason": "我们好像在哪见过 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1462378",
@@ -7833,7 +8450,13 @@
           "statusReason": "我在苏州学非遗 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1647675",
@@ -7842,7 +8465,8 @@
       "platformIds": {
         "maoyan": "1812825",
         "taopiaopiao": "1647675",
-        "douban": "37497419"
+        "douban": "37497419",
+        "boxOffice": "00102820026"
       },
       "englishTitle": "The Wuhan Mission",
       "originalYear": 2026,
@@ -7860,7 +8484,7 @@
         "#dc8f9e"
       ],
       "motif": "武",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-16",
       "lastSeenInTheatersAt": "2026-10-29",
@@ -7913,7 +8537,13 @@
           "statusReason": "武汉任务 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.01,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1472366",
@@ -7994,7 +8624,13 @@
           "statusReason": "喜欢高兴爱 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1651220",
@@ -8003,7 +8639,8 @@
       "platformIds": {
         "maoyan": "1601225",
         "taopiaopiao": "1651220",
-        "douban": "36083358"
+        "douban": "36083358",
+        "boxOffice": "00105812024"
       },
       "englishTitle": "BACK HOME",
       "originalYear": 2025,
@@ -8021,7 +8658,7 @@
         "#d5aa61"
       ],
       "motif": "乡",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-03",
       "lastSeenInTheatersAt": "2026-11-29",
@@ -8074,7 +8711,13 @@
           "statusReason": "乡归 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1447929",
@@ -8161,7 +8804,13 @@
           "statusReason": "向阳青春 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1515793",
@@ -8170,7 +8819,8 @@
       "platformIds": {
         "maoyan": "1516940",
         "taopiaopiao": "1515793",
-        "douban": "36464801"
+        "douban": "36464801",
+        "boxOffice": "00100302026"
       },
       "englishTitle": "The Elephant Odyssey",
       "originalYear": 2026,
@@ -8188,7 +8838,7 @@
         "#dc8f9e"
       ],
       "motif": "象",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-15",
       "lastSeenInTheatersAt": "2026-12-07",
@@ -8241,7 +8891,13 @@
           "statusReason": "象行记 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.01,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1641769",
@@ -8317,7 +8973,13 @@
           "statusReason": "小，大，远 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1572923",
@@ -8397,7 +9059,13 @@
           "statusReason": "小米的心事 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1519677",
@@ -8406,7 +9074,8 @@
       "platformIds": {
         "maoyan": "1520561",
         "taopiaopiao": "1519677",
-        "douban": "37407699"
+        "douban": "37407699",
+        "boxOffice": "00104992024"
       },
       "englishTitle": "THANK YOU INCLUSION",
       "originalYear": 2026,
@@ -8426,7 +9095,7 @@
         "#db8a50"
       ],
       "motif": "谢",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-07",
       "lastSeenInTheatersAt": "2026-11-25",
@@ -8479,7 +9148,13 @@
           "statusReason": "谢谢你的包容 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1644715",
@@ -8559,7 +9234,13 @@
           "statusReason": "新大头儿子和小头爸爸之天眼系列：失控的第七天 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1617683",
@@ -8645,7 +9326,13 @@
           "statusReason": "续范亭将军 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1513853",
@@ -8730,7 +9417,13 @@
           "statusReason": "寻秘自然：地球往事 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1539559",
@@ -8810,7 +9503,13 @@
           "statusReason": "寻秘自然：生命密码 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1513852",
@@ -8896,7 +9595,13 @@
           "statusReason": "寻秘自然：无形之力 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1521475",
@@ -8905,7 +9610,8 @@
       "platformIds": {
         "maoyan": "1514180",
         "taopiaopiao": "1521475",
-        "douban": "36641112"
+        "douban": "36641112",
+        "boxOffice": "00103762025"
       },
       "englishTitle": "Shining in the Mountain",
       "originalYear": 2026,
@@ -8925,7 +9631,7 @@
         "#d5aa61"
       ],
       "motif": "一",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-02",
       "lastSeenInTheatersAt": "2026-11-19",
@@ -8978,7 +9684,13 @@
           "statusReason": "一朵山花别样红 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1637621",
@@ -9063,7 +9775,13 @@
           "statusReason": "一路超平安 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1509621",
@@ -9143,7 +9861,13 @@
           "statusReason": "渔村之恋 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1551573",
@@ -9228,7 +9952,13 @@
           "statusReason": "浴血困牛山 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1601086",
@@ -9308,7 +10038,13 @@
           "statusReason": "只想比你多活一天 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1629641",
@@ -9388,7 +10124,13 @@
           "statusReason": "主场 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-28002",
@@ -9461,7 +10203,13 @@
           "statusReason": "状元媒（戏曲·京剧） is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1641605",
@@ -9470,7 +10218,8 @@
       "platformIds": {
         "maoyan": "1775181",
         "taopiaopiao": "1641605",
-        "douban": "38686811"
+        "douban": "38686811",
+        "boxOffice": "00101270026"
       },
       "englishTitle": "Light Chaser",
       "originalYear": 2026,
@@ -9489,7 +10238,7 @@
         "#dc8f9e"
       ],
       "motif": "追",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-09-21",
       "lastSeenInTheatersAt": "2026-11-29",
@@ -9542,7 +10291,13 @@
           "statusReason": "追光者 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.02,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1549253",
@@ -9622,7 +10377,13 @@
           "statusReason": "最后，一根稻草托起了下巴 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1564475",
@@ -9704,7 +10465,13 @@
           "statusReason": "最小的大片 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1610648",
@@ -9713,7 +10480,8 @@
       "platformIds": {
         "maoyan": "1855083",
         "taopiaopiao": "1610648",
-        "douban": "36778103"
+        "douban": "36778103",
+        "boxOffice": "07502050026"
       },
       "englishTitle": "Misérables, Les",
       "originalYear": 2026,
@@ -9786,7 +10554,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 8.4
+      "cachedComposite": 8.4,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 20.45,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1660292",
@@ -9796,7 +10570,8 @@
         "maoyan": "1508224",
         "taopiaopiao": "1660292",
         "douban": "36618556",
-        "mtime": "278493"
+        "mtime": "278493",
+        "boxOffice": "05102010026"
       },
       "englishTitle": "Wicker",
       "originalYear": 2026,
@@ -9874,7 +10649,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 7.5
+      "cachedComposite": 7.5,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.72,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1654981",
@@ -9901,7 +10682,7 @@
         "#db8a50"
       ],
       "motif": "沧",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-12-08",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -9955,7 +10736,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 8.1
+      "cachedComposite": 8.1,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1611986",
@@ -9965,7 +10752,8 @@
         "maoyan": "1436456",
         "taopiaopiao": "1611986",
         "douban": "35524329",
-        "mtime": "278489"
+        "mtime": "278489",
+        "boxOffice": "07502040026"
       },
       "englishTitle": "De Gaulle: Resistance / La Bataille de Gaulle: L'âge de fer",
       "originalYear": 2026,
@@ -9985,7 +10773,7 @@
         "#dc7759"
       ],
       "motif": "戴",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-12-05",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -10043,7 +10831,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 7.8
+      "cachedComposite": 7.8,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.45,
+        "reason": "preview"
+      }
     },
     {
       "id": "taopiaopiao-1591662",
@@ -10053,7 +10847,8 @@
         "maoyan": "1256044",
         "taopiaopiao": "1591662",
         "mtime": "236009",
-        "douban": "23774856"
+        "douban": "23774856",
+        "boxOffice": "05101781026"
       },
       "englishTitle": "The Cat in the Hat",
       "originalYear": 2026,
@@ -10074,7 +10869,7 @@
         "#dc7759"
       ],
       "motif": "戴",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-29",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -10132,7 +10927,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 7.3
+      "cachedComposite": 7.3,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.02,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1536358",
@@ -10141,7 +10942,8 @@
       "platformIds": {
         "maoyan": "1531069",
         "taopiaopiao": "1536358",
-        "douban": "37388286"
+        "douban": "37388286",
+        "boxOffice": "00106372025"
       },
       "englishTitle": "For Better or Worse",
       "originalYear": 2025,
@@ -10159,7 +10961,7 @@
         "#d7b66b"
       ],
       "motif": "夫",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-23",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -10213,7 +11015,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 7
+      "cachedComposite": 7,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.01,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1559062",
@@ -10223,7 +11031,8 @@
         "maoyan": "1365174",
         "taopiaopiao": "1559062",
         "mtime": "278457",
-        "douban": "35209727"
+        "douban": "35209727",
+        "boxOffice": "00101560026"
       },
       "englishTitle": "Hideaway：The Dossiers",
       "originalYear": 2026,
@@ -10242,7 +11051,7 @@
         "#78b9ae"
       ],
       "motif": "密",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-08-18",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -10300,7 +11109,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 6.8
+      "cachedComposite": 6.8,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.04,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1648293",
@@ -10309,7 +11124,8 @@
       "platformIds": {
         "maoyan": "1511601",
         "taopiaopiao": "1648293",
-        "douban": "37047880"
+        "douban": "37047880",
+        "boxOffice": "00102130026"
       },
       "englishTitle": "No escape",
       "originalYear": 2026,
@@ -10329,7 +11145,7 @@
         "#dc7759"
       ],
       "motif": "民",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-26",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -10381,7 +11197,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.04,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1576712",
@@ -10391,7 +11213,8 @@
         "maoyan": "1594939",
         "taopiaopiao": "1576712",
         "douban": "37503053",
-        "mtime": "278488"
+        "mtime": "278488",
+        "boxOffice": "05101891026"
       },
       "englishTitle": "Hexed",
       "originalYear": 2026,
@@ -10470,7 +11293,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 7.1
+      "cachedComposite": 7.1,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 3.47,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1595257",
@@ -10479,7 +11308,8 @@
       "platformIds": {
         "maoyan": "1626071",
         "taopiaopiao": "1595257",
-        "douban": "36963105"
+        "douban": "36963105",
+        "boxOffice": "05102060026"
       },
       "englishTitle": "Josephine",
       "originalYear": 2026,
@@ -10553,7 +11383,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 8.4
+      "cachedComposite": 8.4,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.85,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1630879",
@@ -10563,7 +11399,8 @@
         "maoyan": "1447558",
         "taopiaopiao": "1630879",
         "mtime": "273349",
-        "douban": "35622269"
+        "douban": "35622269",
+        "boxOffice": "00301771026"
       },
       "englishTitle": "DEMIGOD: The Legend Begins",
       "originalYear": 2022,
@@ -10583,7 +11420,7 @@
         "#dc7759"
       ],
       "motif": "霹",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-12",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -10641,7 +11478,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 6.9
+      "cachedComposite": 6.9,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.02,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1578777",
@@ -10650,7 +11493,8 @@
       "platformIds": {
         "maoyan": "1366184",
         "taopiaopiao": "1578777",
-        "douban": "35211934"
+        "douban": "35211934",
+        "boxOffice": "00301870026"
       },
       "englishTitle": "Deep Quiet Room",
       "originalYear": 2026,
@@ -10668,7 +11512,7 @@
         "#d5aa61"
       ],
       "motif": "深",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-13",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -10722,7 +11566,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 6.9
+      "cachedComposite": 6.9,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1611920",
@@ -10731,7 +11581,8 @@
       "platformIds": {
         "maoyan": "1640476",
         "taopiaopiao": "1611920",
-        "douban": "37322586"
+        "douban": "37322586",
+        "boxOffice": "04101310026"
       },
       "englishTitle": "Happy Birthday",
       "originalYear": 2025,
@@ -10749,7 +11600,7 @@
         "#78b9ae"
       ],
       "motif": "生",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-09-16",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -10803,7 +11654,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 8.9
+      "cachedComposite": 8.9,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.05,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1388372",
@@ -10813,7 +11670,8 @@
         "maoyan": "1374350",
         "taopiaopiao": "1388372",
         "douban": "35068655",
-        "mtime": "271126"
+        "mtime": "271126",
+        "boxOffice": "00103982025"
       },
       "englishTitle": "LOVE TEST",
       "originalYear": 2026,
@@ -10891,7 +11749,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 5
+      "cachedComposite": 5,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.29,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1566402",
@@ -10901,7 +11765,8 @@
         "maoyan": "1566940",
         "taopiaopiao": "1566402",
         "douban": "37409137",
-        "mtime": "278491"
+        "mtime": "278491",
+        "boxOffice": "00101460026"
       },
       "englishTitle": "PROBATION",
       "originalYear": 2026,
@@ -10979,7 +11844,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 5.5
+      "cachedComposite": 5.5,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.14,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1634625",
@@ -10988,7 +11859,8 @@
       "platformIds": {
         "maoyan": "1365977",
         "taopiaopiao": "1634625",
-        "douban": "35211543"
+        "douban": "35211543",
+        "boxOffice": "00104802025"
       },
       "englishTitle": "AN IRREPLACEABLE LOVE",
       "originalYear": 2026,
@@ -11007,7 +11879,7 @@
         "#78b9ae"
       ],
       "motif": "无",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-11-02",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -11059,7 +11931,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.09,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1661288",
@@ -11068,7 +11946,8 @@
       "platformIds": {
         "maoyan": "1535847",
         "taopiaopiao": "1661288",
-        "douban": "36494168"
+        "douban": "36494168",
+        "boxOffice": "00301900026"
       },
       "englishTitle": "I Liked You",
       "originalYear": 2025,
@@ -11141,7 +12020,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 6.9
+      "cachedComposite": 6.9,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 5.49,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1477648",
@@ -11150,7 +12035,8 @@
       "platformIds": {
         "maoyan": "1500534",
         "taopiaopiao": "1477648",
-        "douban": "36449264"
+        "douban": "36449264",
+        "boxOffice": "00104792024"
       },
       "englishTitle": "Linka Linka",
       "originalYear": 2025,
@@ -11168,7 +12054,7 @@
         "#dc8f9e"
       ],
       "motif": "一",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-01",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -11222,7 +12108,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 7.4
+      "cachedComposite": 7.4,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1514553",
@@ -11232,7 +12124,8 @@
         "maoyan": "1515986",
         "taopiaopiao": "1514553",
         "douban": "37028707",
-        "mtime": "278496"
+        "mtime": "278496",
+        "boxOffice": "00100780026"
       },
       "englishTitle": "指尖谋杀",
       "originalYear": 2026,
@@ -11308,7 +12201,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 6.7
+      "cachedComposite": 6.7,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.59,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1658177",
@@ -11317,7 +12216,8 @@
       "platformIds": {
         "maoyan": "1825688",
         "taopiaopiao": "1658177",
-        "douban": "36886420"
+        "douban": "36886420",
+        "boxOffice": "05102020026"
       },
       "englishTitle": "Crawlers",
       "originalYear": 2026,
@@ -11391,7 +12291,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 6.6
+      "cachedComposite": 6.6,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 1.57,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1543840",
@@ -11473,7 +12379,13 @@
           "statusReason": "爸爸 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 7.6
+      "cachedComposite": 7.6,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1434580",
@@ -11557,7 +12469,13 @@
           "statusReason": "百川东到海 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 7
+      "cachedComposite": 7,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1580837",
@@ -11643,7 +12561,13 @@
           "statusReason": "不想失去你 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1411741",
@@ -11730,7 +12654,13 @@
           "statusReason": "大熊雨林 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 8.5
+      "cachedComposite": 8.5,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1525328",
@@ -11814,7 +12744,13 @@
           "statusReason": "冬旅人 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 6.4
+      "cachedComposite": 6.4,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1550561",
@@ -11824,7 +12760,8 @@
         "maoyan": "1499664",
         "taopiaopiao": "1550561",
         "douban": "37088929",
-        "mtime": "278481"
+        "mtime": "278481",
+        "boxOffice": "00104362025"
       },
       "englishTitle": "Raging Tiger",
       "originalYear": 2026,
@@ -11845,7 +12782,7 @@
         "#d5aa61"
       ],
       "motif": "愤",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-19",
       "lastSeenInTheatersAt": "2026-11-19",
@@ -11902,7 +12839,13 @@
           "statusReason": "愤怒的老虎 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.01,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1338018",
@@ -11992,7 +12935,13 @@
           "statusReason": "歌声缘何慢半拍 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 6.9
+      "cachedComposite": 6.9,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1506010",
@@ -12076,7 +13025,13 @@
           "statusReason": "怪屋 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 5.9
+      "cachedComposite": 5.9,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1580378",
@@ -12158,7 +13113,13 @@
           "statusReason": "浪花儿 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 7.4
+      "cachedComposite": 7.4,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1565405",
@@ -12245,7 +13206,13 @@
           "statusReason": "青铜葵花 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 6.3
+      "cachedComposite": 6.3,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1478304",
@@ -12332,7 +13299,13 @@
           "statusReason": "我想留在你身边 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-215237",
@@ -12416,7 +13389,13 @@
           "statusReason": "谢瑶环 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 8.6
+      "cachedComposite": 8.6,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1546474",
@@ -12503,7 +13482,13 @@
           "statusReason": "营救飞虎 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1555715",
@@ -12590,7 +13575,13 @@
           "statusReason": "植物学家 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 6.7
+      "cachedComposite": 6.7,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1448919",
@@ -12600,7 +13591,8 @@
         "maoyan": "1489530",
         "taopiaopiao": "1448919",
         "douban": "36208896",
-        "mtime": "273556"
+        "mtime": "273556",
+        "boxOffice": "00101042024"
       },
       "englishTitle": "ULTIMATE REVENGE",
       "originalYear": 2026,
@@ -12702,7 +13694,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 6.1
+      "cachedComposite": 6.1,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 1.47,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1571315",
@@ -12712,7 +13710,8 @@
         "maoyan": "1589333",
         "taopiaopiao": "1571315",
         "douban": "37154591",
-        "mtime": "277295"
+        "mtime": "277295",
+        "boxOffice": "05102000026"
       },
       "englishTitle": "Clayface",
       "originalYear": 2026,
@@ -12814,7 +13813,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 7.9
+      "cachedComposite": 7.9,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 10.15,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-47006",
@@ -12822,7 +13827,8 @@
       "year": 2011,
       "platformIds": {
         "maoyan": "75313",
-        "taopiaopiao": "47006"
+        "taopiaopiao": "47006",
+        "boxOffice": "05101130026"
       },
       "englishTitle": "Kill Bill: The Whole Bloody Affair",
       "originalYear": 2011,
@@ -12841,7 +13847,7 @@
         "#d5aa61"
       ],
       "motif": "杀",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-08-18",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -12890,7 +13896,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.01,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1532083",
@@ -12900,7 +13912,8 @@
         "maoyan": "1492796",
         "taopiaopiao": "1532083",
         "douban": "36313679",
-        "mtime": "274430"
+        "mtime": "274430",
+        "boxOffice": "07500432025"
       },
       "englishTitle": "We Live in Time",
       "originalYear": 2024,
@@ -13002,7 +14015,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 6.5
+      "cachedComposite": 6.5,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.13,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1563478",
@@ -13011,7 +14030,8 @@
       "platformIds": {
         "maoyan": "1608027",
         "taopiaopiao": "1563478",
-        "douban": "37344902"
+        "douban": "37344902",
+        "boxOffice": "07501631026"
       },
       "englishTitle": "Shaun the Sheep: The Beast of Mossy Bottom",
       "originalYear": 2026,
@@ -13083,7 +14103,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.1,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-47179",
@@ -13093,7 +14119,8 @@
         "maoyan": "298609",
         "taopiaopiao": "47179",
         "douban": "1294417",
-        "mtime": "13835"
+        "mtime": "13835",
+        "boxOffice": "00201372025"
       },
       "englishTitle": "Swordsman 2",
       "originalYear": 1992,
@@ -13113,7 +14140,7 @@
         "#d5aa61"
       ],
       "motif": "笑",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-23",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -13173,7 +14200,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 8.4
+      "cachedComposite": 8.4,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1560928",
@@ -13183,7 +14216,8 @@
         "maoyan": "1563514",
         "taopiaopiao": "1560928",
         "mtime": "278485",
-        "douban": "37295792"
+        "douban": "37295792",
+        "boxOffice": "00105952025"
       },
       "englishTitle": "The Coffin Swap",
       "originalYear": 2026,
@@ -13202,7 +14236,7 @@
         "#d7b66b"
       ],
       "motif": "心",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-29",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -13260,7 +14294,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 5.5
+      "cachedComposite": 5.5,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.06,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1638393",
@@ -13269,7 +14309,8 @@
       "platformIds": {
         "maoyan": "1855087",
         "taopiaopiao": "1638393",
-        "douban": "37822528"
+        "douban": "37822528",
+        "boxOffice": "05101802026"
       },
       "englishTitle": "Everest: The Other Side",
       "originalYear": 2026,
@@ -13340,7 +14381,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 1.71,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1583432",
@@ -13452,7 +14499,13 @@
           "statusReason": "不成功穿越指南 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 6.5
+      "cachedComposite": 6.5,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-176554",
@@ -13536,7 +14589,13 @@
           "statusReason": "错位 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 7.5
+      "cachedComposite": 7.5,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-533057",
@@ -13623,7 +14682,13 @@
           "statusReason": "电梯上 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 6.8
+      "cachedComposite": 6.8,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "national-theatre-live-hamlet-2015",
@@ -13706,7 +14771,13 @@
       "autoDiscovered": false,
       "firstSeenInTheatersAt": "2026-08-17",
       "lastSeenInTheatersAt": "2026-09-23",
-      "cachedComposite": 7.8
+      "cachedComposite": 7.8,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1639628",
@@ -13791,7 +14862,13 @@
           "statusReason": "活色生香 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 6.2
+      "cachedComposite": 6.2,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-173148",
@@ -13880,7 +14957,13 @@
           "statusReason": "机器人总动员 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 8.8
+      "cachedComposite": 8.8,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1504600",
@@ -13969,7 +15052,13 @@
           "statusReason": "狂野时代 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 6.4
+      "cachedComposite": 6.4,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-27974",
@@ -14051,7 +15140,13 @@
           "statusReason": "龙凤呈祥 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 7.3
+      "cachedComposite": 7.3,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1597503",
@@ -14133,7 +15228,13 @@
           "statusReason": "罗斯 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 7.2
+      "cachedComposite": 7.2,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-215234",
@@ -14219,7 +15320,13 @@
           "statusReason": "穆桂英挂帅 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 6.3
+      "cachedComposite": 6.3,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1556576",
@@ -14307,7 +15414,13 @@
           "statusReason": "燃烧吧！爸爸 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 6.6
+      "cachedComposite": 6.6,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1530123",
@@ -14394,7 +15507,13 @@
           "statusReason": "数到三 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 6.8
+      "cachedComposite": 6.8,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-166288",
@@ -14481,7 +15600,13 @@
           "statusReason": "丝路花雨 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 8.4
+      "cachedComposite": 8.4,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1571173",
@@ -14570,7 +15695,13 @@
           "statusReason": "死亡禁区实录 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 5
+      "cachedComposite": 5,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-147267",
@@ -14653,7 +15784,13 @@
           "statusReason": "四渡赤水 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 7
+      "cachedComposite": 7,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1611755",
@@ -14735,7 +15872,13 @@
           "statusReason": "四减三 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 6
+      "cachedComposite": 6,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1532587",
@@ -14823,7 +15966,13 @@
           "statusReason": "侦战 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 5
+      "cachedComposite": 5,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1591827",
@@ -14832,7 +15981,8 @@
       "platformIds": {
         "maoyan": "381446",
         "taopiaopiao": "1591827",
-        "douban": "3598366"
+        "douban": "3598366",
+        "boxOffice": "00105732025"
       },
       "englishTitle": "正義は勝つ",
       "originalYear": 1995,
@@ -14851,7 +16001,7 @@
         "#d5aa61"
       ],
       "motif": "正",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-09-03",
       "lastSeenInTheatersAt": "2026-10-27",
@@ -14907,7 +16057,13 @@
           "statusReason": "正义必胜 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 7.2
+      "cachedComposite": 7.2,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1552577",
@@ -14994,7 +16150,13 @@
           "statusReason": "猪猪侠大电影之竞速小英雄 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": null
+      "cachedComposite": null,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1512156",
@@ -15025,7 +16187,7 @@
         "#d7b66b"
       ],
       "motif": "超",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-12-05",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -15085,7 +16247,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 5.1
+      "cachedComposite": 5.1,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1529356",
@@ -15095,7 +16263,8 @@
         "maoyan": "1528132",
         "taopiaopiao": "1529356",
         "douban": "36915988",
-        "mtime": "276362"
+        "mtime": "276362",
+        "boxOffice": "05101940026"
       },
       "englishTitle": "The Hunger Games: Sunrise on the Reaping",
       "originalYear": 2026,
@@ -15198,7 +16367,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 6
+      "cachedComposite": 6,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 5.13,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1521716",
@@ -15207,7 +16382,8 @@
       "platformIds": {
         "maoyan": "1522657",
         "taopiaopiao": "1521716",
-        "douban": "36809864"
+        "douban": "36809864",
+        "boxOffice": "00102702025"
       },
       "englishTitle": "Dead To Rights",
       "originalYear": 2025,
@@ -15227,7 +16403,7 @@
         "#dc7759"
       ],
       "motif": "南",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-09",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -15281,7 +16457,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 8.9
+      "cachedComposite": 8.9,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1434133",
@@ -15290,7 +16472,8 @@
       "platformIds": {
         "maoyan": "1455644",
         "taopiaopiao": "1434133",
-        "douban": "38581618"
+        "douban": "38581618",
+        "boxOffice": "00103542025"
       },
       "englishTitle": "牛来",
       "originalYear": 2026,
@@ -15308,7 +16491,7 @@
         "#d7b66b"
       ],
       "motif": "牛",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-08-18",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -15362,7 +16545,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 5.5
+      "cachedComposite": 5.5,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.01,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1518953",
@@ -15371,7 +16560,8 @@
       "platformIds": {
         "maoyan": "1519937",
         "taopiaopiao": "1518953",
-        "douban": "36752981"
+        "douban": "36752981",
+        "boxOffice": "00100111026"
       },
       "englishTitle": "THREE KINGDOMS: THE BEGINNING",
       "originalYear": 2026,
@@ -15390,7 +16580,7 @@
         "#dc8f9e"
       ],
       "motif": "三",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-08",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -15444,7 +16634,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 8.4
+      "cachedComposite": 8.4,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.03,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1409686",
@@ -15453,7 +16649,8 @@
       "platformIds": {
         "maoyan": "1441786",
         "taopiaopiao": "1409686",
-        "douban": "35575567"
+        "douban": "35575567",
+        "boxOffice": "05100132024"
       },
       "englishTitle": "Dune: Part Two",
       "originalYear": 2024,
@@ -15528,7 +16725,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 7.8
+      "cachedComposite": 7.8,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 1.02,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1581628",
@@ -15538,7 +16741,8 @@
         "maoyan": "1604748",
         "taopiaopiao": "1581628",
         "douban": "37667015",
-        "mtime": "278248"
+        "mtime": "278248",
+        "boxOffice": "00102680026"
       },
       "englishTitle": "MR. & MRS. PARDON",
       "originalYear": 2026,
@@ -15615,7 +16819,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 7.2
+      "cachedComposite": 7.2,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 4.74,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1557745",
@@ -15624,7 +16834,8 @@
       "platformIds": {
         "maoyan": "1552906",
         "taopiaopiao": "1557745",
-        "mtime": "278476"
+        "mtime": "278476",
+        "boxOffice": "00102260026"
       },
       "englishTitle": "TRACES OF JUSTICE",
       "originalYear": 2026,
@@ -15697,7 +16908,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 8
+      "cachedComposite": 8,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 11.22,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1591637",
@@ -15707,7 +16924,8 @@
         "maoyan": "1586199",
         "taopiaopiao": "1591637",
         "douban": "37068446",
-        "mtime": "278475"
+        "mtime": "278475",
+        "boxOffice": "06701570026"
       },
       "englishTitle": "Resident Evil",
       "originalYear": 2026,
@@ -15787,7 +17005,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 6.6
+      "cachedComposite": 6.6,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 5.3,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1554055",
@@ -15797,7 +17021,8 @@
         "maoyan": "1545588",
         "taopiaopiao": "1554055",
         "douban": "37191746",
-        "mtime": "278306"
+        "mtime": "278306",
+        "boxOffice": "00101510026"
       },
       "englishTitle": "CROSSING",
       "releaseDateChina": "2026-06-26",
@@ -15897,7 +17122,13 @@
         }
       },
       "cachedComposite": 7.1,
-      "originalYear": 2026
+      "originalYear": 2026,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.12,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1479395",
@@ -15907,7 +17138,8 @@
         "maoyan": "1502289",
         "taopiaopiao": "1479395",
         "douban": "36424371",
-        "mtime": "278483"
+        "mtime": "278483",
+        "boxOffice": "00103902025"
       },
       "englishTitle": "Embers",
       "originalYear": 2026,
@@ -15925,7 +17157,7 @@
         "#d5aa61"
       ],
       "motif": "我",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-23",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -15983,7 +17215,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 6.1
+      "cachedComposite": 6.1,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.03,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1533543",
@@ -15993,7 +17231,8 @@
         "maoyan": "1528975",
         "taopiaopiao": "1533543",
         "mtime": "276657",
-        "douban": "36964833"
+        "douban": "36964833",
+        "boxOffice": "00100211026"
       },
       "englishTitle": "Peppa Pig: Perfect Holiday",
       "originalYear": 2026,
@@ -16071,7 +17310,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 7.5
+      "cachedComposite": 7.5,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.1,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1568764",
@@ -16081,7 +17326,8 @@
         "maoyan": "1578266",
         "taopiaopiao": "1568764",
         "douban": "37403222",
-        "mtime": "278477"
+        "mtime": "278477",
+        "boxOffice": "00102550026"
       },
       "englishTitle": "GO FOR BROKE 2",
       "originalYear": 2026,
@@ -16100,7 +17346,7 @@
         "#dc7759"
       ],
       "motif": "重",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-09-25",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -16158,7 +17404,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 7.4
+      "cachedComposite": 7.4,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.02,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-53996",
@@ -16240,7 +17492,13 @@
           "statusReason": "百鸟朝凤 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 8
+      "cachedComposite": 8,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1437081",
@@ -16330,7 +17588,13 @@
           "statusReason": "大唐妖探 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 6.5
+      "cachedComposite": 6.5,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1379053",
@@ -16414,7 +17678,13 @@
           "statusReason": "敦煌英雄 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 5.7
+      "cachedComposite": 5.7,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1633562",
@@ -16526,7 +17796,13 @@
           "statusReason": "鲸口脱险 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 5.9
+      "cachedComposite": 5.9,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1448764",
@@ -16610,7 +17886,13 @@
           "statusReason": "老江湖 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 5.1
+      "cachedComposite": 5.1,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "make-zhonghe-great-again-2026",
@@ -16698,7 +17980,13 @@
       "autoDiscovered": false,
       "firstSeenInTheatersAt": "2026-08-17",
       "lastSeenInTheatersAt": "2026-09-30",
-      "cachedComposite": 6.7
+      "cachedComposite": 6.7,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1557098",
@@ -16811,7 +18099,13 @@
           "statusReason": "怒之杀 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 6
+      "cachedComposite": 6,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "to-your-island-2026",
@@ -16838,7 +18132,8 @@
         "douban": "35275131",
         "mtime": "274060",
         "maoyan": "1375786",
-        "taopiaopiao": "1428844"
+        "taopiaopiao": "1428844",
+        "boxOffice": "00100171026"
       },
       "ratings": {
         "douban": {
@@ -16919,11 +18214,17 @@
           "statusReason": "去你的岛 is not on the current Taopiaopiao list"
         }
       },
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": false,
       "firstSeenInTheatersAt": "2026-08-17",
       "lastSeenInTheatersAt": "2026-11-29",
-      "cachedComposite": 7.7
+      "cachedComposite": 7.7,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-2041",
@@ -17012,7 +18313,13 @@
           "statusReason": "人生 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 7.6
+      "cachedComposite": 7.6,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "keep-real-2026",
@@ -17100,7 +18407,13 @@
       "autoDiscovered": false,
       "firstSeenInTheatersAt": "2026-08-17",
       "lastSeenInTheatersAt": "2026-09-27",
-      "cachedComposite": 6.9
+      "cachedComposite": 6.9,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1520877",
@@ -17110,7 +18423,8 @@
         "maoyan": "1521734",
         "taopiaopiao": "1520877",
         "mtime": "275788",
-        "douban": "36791178"
+        "douban": "36791178",
+        "boxOffice": "05101101026"
       },
       "englishTitle": "PAW PATROL: THE DINO MOVIE",
       "releaseDateChina": "2026-08-08",
@@ -17129,7 +18443,7 @@
         "#dc7759"
       ],
       "motif": "汪",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-08-17",
       "lastSeenInTheatersAt": "2026-12-07",
@@ -17188,7 +18502,13 @@
         }
       },
       "cachedComposite": 7.8,
-      "originalYear": 2026
+      "originalYear": 2026,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1537470",
@@ -17275,7 +18595,13 @@
         }
       },
       "cachedComposite": 6.8,
-      "originalYear": 2026
+      "originalYear": 2026,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-113366",
@@ -17386,7 +18712,13 @@
           "statusReason": "野山 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 7.3
+      "cachedComposite": 7.3,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-215235",
@@ -17476,7 +18808,13 @@
           "statusReason": "赵氏孤儿 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 5.8
+      "cachedComposite": 5.8,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "i-know-who-you-are-2026",
@@ -17564,7 +18902,13 @@
       "autoDiscovered": false,
       "firstSeenInTheatersAt": "2026-08-17",
       "lastSeenInTheatersAt": "2026-10-16",
-      "cachedComposite": 7.7
+      "cachedComposite": 7.7,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1556767",
@@ -17574,7 +18918,8 @@
         "maoyan": "1545360",
         "taopiaopiao": "1556767",
         "douban": "36808876",
-        "mtime": "277238"
+        "mtime": "277238",
+        "boxOffice": "05101180026"
       },
       "englishTitle": "The Odyssey",
       "releaseDateChina": "2026-08-14",
@@ -17654,7 +18999,13 @@
         }
       },
       "cachedComposite": 8.5,
-      "originalYear": 2026
+      "originalYear": 2026,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.35,
+        "reason": "regular"
+      }
     },
     {
       "id": "all-wishes-come-true-2026",
@@ -17682,7 +19033,8 @@
         "douban": "36882191",
         "mtime": "278385",
         "maoyan": "1525868",
-        "taopiaopiao": "1525003"
+        "taopiaopiao": "1525003",
+        "boxOffice": "00100071026"
       },
       "ratings": {
         "douban": {
@@ -17743,7 +19095,13 @@
       "autoDiscovered": false,
       "firstSeenInTheatersAt": "2026-08-17",
       "lastSeenInTheatersAt": "2026-12-09",
-      "cachedComposite": 8.6
+      "cachedComposite": 8.6,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.85,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1229361",
@@ -17753,7 +19111,8 @@
         "maoyan": "1217236",
         "taopiaopiao": "1229361",
         "douban": "27102569",
-        "mtime": "250539"
+        "mtime": "250539",
+        "boxOffice": "00107232018"
       },
       "englishTitle": "Cry Me A Sad River",
       "originalYear": 2018,
@@ -17833,7 +19192,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 6.6
+      "cachedComposite": 6.6,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.51,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-1615638",
@@ -17843,7 +19208,8 @@
         "maoyan": "1587931",
         "taopiaopiao": "1615638",
         "douban": "37450627",
-        "mtime": "278455"
+        "mtime": "278455",
+        "boxOffice": "05101120026"
       },
       "englishTitle": "Obsession",
       "releaseDateChina": "2026-07-24",
@@ -17922,7 +19288,13 @@
         }
       },
       "cachedComposite": 7.6,
-      "originalYear": 2025
+      "originalYear": 2025,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.17,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-169129",
@@ -17932,7 +19304,8 @@
         "maoyan": "1292",
         "taopiaopiao": "169129",
         "douban": "1292001",
-        "mtime": "10746"
+        "mtime": "10746",
+        "boxOffice": "07802072019"
       },
       "englishTitle": "La leggenda del pianista sull'oceano",
       "originalYear": 1998,
@@ -18011,7 +19384,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 8.8
+      "cachedComposite": 8.8,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.26,
+        "reason": "regular"
+      }
     },
     {
       "id": "once-upon-a-time-middle-east-2026",
@@ -18037,7 +19416,8 @@
         "douban": "35811064",
         "mtime": "271884",
         "maoyan": "1462628",
-        "taopiaopiao": "1425620"
+        "taopiaopiao": "1425620",
+        "boxOffice": "00102860026"
       },
       "ratings": {
         "douban": {
@@ -18099,7 +19479,13 @@
       "autoDiscovered": false,
       "firstSeenInTheatersAt": "2026-08-17",
       "lastSeenInTheatersAt": "2026-12-09",
-      "cachedComposite": 9.1
+      "cachedComposite": 9.1,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 2.66,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-90488",
@@ -18109,7 +19495,8 @@
         "maoyan": "246966",
         "taopiaopiao": "90488",
         "douban": "25798131",
-        "mtime": "208299"
+        "mtime": "208299",
+        "boxOffice": "05101450026"
       },
       "englishTitle": "John Wick",
       "originalYear": 2014,
@@ -18129,7 +19516,7 @@
         "#d7b66b"
       ],
       "motif": "疾",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-23",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -18189,7 +19576,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 7.5
+      "cachedComposite": 7.5,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.03,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1577754",
@@ -18199,7 +19592,8 @@
         "maoyan": "1595625",
         "taopiaopiao": "1577754",
         "mtime": "278068",
-        "douban": "37508847"
+        "douban": "37508847",
+        "boxOffice": "00103080026"
       },
       "englishTitle": "V",
       "originalYear": 2026,
@@ -18278,7 +19672,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 8
+      "cachedComposite": 8,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.49,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-205763",
@@ -18307,7 +19707,7 @@
         "#d5aa61"
       ],
       "motif": "驴",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-10",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -18367,7 +19767,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 7.4
+      "cachedComposite": 7.4,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-529182",
@@ -18377,7 +19783,8 @@
         "maoyan": "1164582",
         "taopiaopiao": "529182",
         "douban": "3001114",
-        "mtime": "83214"
+        "mtime": "83214",
+        "boxOffice": "05100872021"
       },
       "englishTitle": "Dune",
       "originalYear": 2021,
@@ -18457,7 +19864,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 6.6
+      "cachedComposite": 6.6,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0.41,
+        "reason": "regular"
+      }
     },
     {
       "id": "taopiaopiao-33685",
@@ -18467,7 +19880,8 @@
         "maoyan": "246082",
         "taopiaopiao": "33685",
         "douban": "25964071",
-        "mtime": "218763"
+        "mtime": "218763",
+        "boxOffice": "00103222015"
       },
       "englishTitle": "Goodbye Mr. Loser,Xia Luo Te Fan Nao",
       "originalYear": 2015,
@@ -18486,7 +19900,7 @@
         "#dc8f9e"
       ],
       "motif": "夏",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-08",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -18546,7 +19960,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 8.1
+      "cachedComposite": 8.1,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1324636",
@@ -18576,7 +19996,7 @@
         "#78b9ae"
       ],
       "motif": "悬",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-10",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -18636,7 +20056,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 7.7
+      "cachedComposite": 7.7,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1425646",
@@ -18664,7 +20090,7 @@
         "#78b9ae"
       ],
       "motif": "雪",
-      "catalogStatus": "current",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-10",
       "lastSeenInTheatersAt": "2026-12-09",
@@ -18724,7 +20150,13 @@
           "lastAttemptAt": "2026-12-09T14:44:25.130Z"
         }
       },
-      "cachedComposite": 8
+      "cachedComposite": 8,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1364613",
@@ -18734,7 +20166,8 @@
         "maoyan": "1414385",
         "taopiaopiao": "1364613",
         "douban": "35376457",
-        "mtime": "270120"
+        "mtime": "270120",
+        "boxOffice": "00106262021"
       },
       "englishTitle": "B for Busy",
       "originalYear": 2021,
@@ -18753,7 +20186,7 @@
         "#dc8f9e"
       ],
       "motif": "爱",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-09",
       "lastSeenInTheatersAt": "2026-10-11",
@@ -18814,7 +20247,13 @@
           "statusReason": "爱情神话 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 7.4
+      "cachedComposite": 7.4,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1424575",
@@ -18903,7 +20342,13 @@
           "statusReason": "八角笼中 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 7.8
+      "cachedComposite": 7.8,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1289939",
@@ -18994,7 +20439,13 @@
           "statusReason": "白蛇：缘起 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 8
+      "cachedComposite": 8,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1539473",
@@ -19084,7 +20535,13 @@
           "statusReason": "菜肉馄饨 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 7.4
+      "cachedComposite": 7.4,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-229981",
@@ -19198,7 +20655,13 @@
           "statusReason": "复仇者联盟4：终局之战 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 8.1
+      "cachedComposite": 8.1,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "dear-you-2026",
@@ -19288,7 +20751,13 @@
       "autoDiscovered": false,
       "firstSeenInTheatersAt": "2026-08-17",
       "lastSeenInTheatersAt": "2026-09-30",
-      "cachedComposite": 9.1
+      "cachedComposite": 9.1,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "kung-fu-soccer-2026",
@@ -19377,7 +20846,13 @@
       "autoDiscovered": false,
       "firstSeenInTheatersAt": "2026-08-17",
       "lastSeenInTheatersAt": "2026-10-10",
-      "cachedComposite": 6.8
+      "cachedComposite": 6.8,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1287270",
@@ -19468,7 +20943,13 @@
           "statusReason": "过春天 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 6.9
+      "cachedComposite": 6.9,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1445467",
@@ -19478,7 +20959,8 @@
         "maoyan": "1491059",
         "taopiaopiao": "1445467",
         "douban": "36154853",
-        "mtime": "273306"
+        "mtime": "273306",
+        "boxOffice": "00104702024"
       },
       "englishTitle": "Herstory",
       "originalYear": 2025,
@@ -19498,7 +20980,7 @@
         "#dc7759"
       ],
       "motif": "好",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-09",
       "lastSeenInTheatersAt": "2026-12-05",
@@ -19559,7 +21041,13 @@
           "statusReason": "好东西 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 8.5
+      "cachedComposite": 8.5,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1818",
@@ -19649,7 +21137,13 @@
           "statusReason": "红高粱 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 7.7
+      "cachedComposite": 7.7,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1567301",
@@ -19740,7 +21234,13 @@
         }
       },
       "cachedComposite": 6.1,
-      "originalYear": 2026
+      "originalYear": 2026,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1561902",
@@ -19830,7 +21330,13 @@
           "statusReason": "惊蛰无声 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 7
+      "cachedComposite": 7,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-77409",
@@ -19920,7 +21426,13 @@
         }
       },
       "cachedComposite": 7.5,
-      "originalYear": 2009
+      "originalYear": 2009,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1415129",
@@ -19930,7 +21442,8 @@
         "maoyan": "1418966",
         "taopiaopiao": "1415129",
         "mtime": "276370",
-        "douban": "36624248"
+        "douban": "36624248",
+        "boxOffice": "00102962024"
       },
       "englishTitle": "Into The Mortal World",
       "originalYear": 2025,
@@ -19948,7 +21461,7 @@
         "#db8a50"
       ],
       "motif": "落",
-      "catalogStatus": "archived",
+      "catalogStatus": "limited",
       "autoDiscovered": true,
       "firstSeenInTheatersAt": "2026-10-19",
       "lastSeenInTheatersAt": "2026-11-22",
@@ -20009,7 +21522,13 @@
           "statusReason": "落凡尘 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 8
+      "cachedComposite": 8,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": 0,
+        "reason": "limited-share"
+      }
     },
     {
       "id": "taopiaopiao-1597480",
@@ -20099,7 +21618,13 @@
         }
       },
       "cachedComposite": 7.9,
-      "originalYear": 2026
+      "originalYear": 2026,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1455755",
@@ -20188,7 +21713,13 @@
           "statusReason": "射雕英雄传：侠之大者 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 6.5
+      "cachedComposite": 6.5,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1455772",
@@ -20302,7 +21833,13 @@
           "statusReason": "时间之子 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 7.3
+      "cachedComposite": 7.3,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1560109",
@@ -20393,7 +21930,13 @@
           "statusReason": "逃出绝命街 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 5.6
+      "cachedComposite": 5.6,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1519975",
@@ -20484,7 +22027,13 @@
         }
       },
       "cachedComposite": 7.9,
-      "originalYear": 2026
+      "originalYear": 2026,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1591520",
@@ -20576,7 +22125,13 @@
         }
       },
       "cachedComposite": 6.5,
-      "originalYear": 2026
+      "originalYear": 2026,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-42862",
@@ -20689,7 +22244,13 @@
           "statusReason": "肖申克的救赎 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 9.4
+      "cachedComposite": 9.4,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1333619",
@@ -20780,7 +22341,13 @@
           "statusReason": "新神榜：哪吒重生 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 7.3
+      "cachedComposite": 7.3,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1361765",
@@ -20871,7 +22438,13 @@
           "statusReason": "新神榜：杨戬 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 7.4
+      "cachedComposite": 7.4,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1477172",
@@ -20961,7 +22534,13 @@
           "statusReason": "熊猫计划 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 6.8
+      "cachedComposite": 6.8,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1615677",
@@ -21052,7 +22631,13 @@
           "statusReason": "野兽之心 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 7.2
+      "cachedComposite": 7.2,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1515723",
@@ -21166,7 +22751,13 @@
           "statusReason": "鸳鸯楼·惊魂 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 5.1
+      "cachedComposite": 5.1,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1522792",
@@ -21256,7 +22847,13 @@
         }
       },
       "cachedComposite": 7.8,
-      "originalYear": 2026
+      "originalYear": 2026,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     },
     {
       "id": "taopiaopiao-1614725",
@@ -21369,7 +22966,13 @@
           "statusReason": "坠落2：死点 is not on the current Taopiaopiao list"
         }
       },
-      "cachedComposite": 5.2
+      "cachedComposite": 5.2,
+      "screening": {
+        "date": "2026-12-10",
+        "sourceUrl": "https://zgdypf.zgdypw.cn/box",
+        "sessionSharePercent": null,
+        "reason": "no-regular-evidence"
+      }
     }
   ],
   "calibration": {
@@ -21434,9 +23037,867 @@
     }
   },
   "catalogStatus": {
-    "current": 91,
-    "archived": 159,
+    "current": 34,
+    "limited": 83,
+    "archived": 133,
     "autoDiscovered": 241,
     "total": 250
+  },
+  "screeningSource": {
+    "url": "https://zgdypf.zgdypw.cn/box",
+    "status": "live",
+    "checkedAt": "2026-12-10T10:11:11.912Z",
+    "updatedAt": "2026-12-10T10:11:12.888Z",
+    "date": "2026-12-10",
+    "minimumSessionSharePercent": 0.1,
+    "entries": [
+      {
+        "id": "00100482026",
+        "title": "王俊凯“当·潮汐漫溢”演唱会",
+        "releaseDays": -2,
+        "isPreview": true,
+        "sessionSharePercent": 13.48
+      },
+      {
+        "id": "07502050026",
+        "title": "悲惨世界",
+        "releaseDays": 7,
+        "isPreview": false,
+        "sessionSharePercent": 20.45
+      },
+      {
+        "id": "00102260026",
+        "title": "神探之痕迹",
+        "releaseDays": 71,
+        "isPreview": false,
+        "sessionSharePercent": 11.22
+      },
+      {
+        "id": "05102000026",
+        "title": "泥面人",
+        "releaseDays": 14,
+        "isPreview": false,
+        "sessionSharePercent": 10.15
+      },
+      {
+        "id": "00101040026",
+        "title": "红衣新娘",
+        "releaseDays": 4,
+        "isPreview": false,
+        "sessionSharePercent": 0.06
+      },
+      {
+        "id": "05101940026",
+        "title": "饥饿游戏：收获日出",
+        "releaseDays": 21,
+        "isPreview": false,
+        "sessionSharePercent": 5.13
+      },
+      {
+        "id": "06701570026",
+        "title": "生化危机：爆发夜",
+        "releaseDays": 67,
+        "isPreview": false,
+        "sessionSharePercent": 5.3
+      },
+      {
+        "id": "00102680026",
+        "title": "什么意思夫妇",
+        "releaseDays": 71,
+        "isPreview": false,
+        "sessionSharePercent": 4.74
+      },
+      {
+        "id": "00301900026",
+        "title": "喜欢了你一整个青春",
+        "releaseDays": 6,
+        "isPreview": false,
+        "sessionSharePercent": 5.49
+      },
+      {
+        "id": "05101891026",
+        "title": "魔法秘境",
+        "releaseDays": 14,
+        "isPreview": false,
+        "sessionSharePercent": 3.47
+      },
+      {
+        "id": "00102860026",
+        "title": "欢迎来龙餐馆",
+        "releaseDays": 122,
+        "isPreview": false,
+        "sessionSharePercent": 2.66
+      },
+      {
+        "id": "00106362024",
+        "title": "永不失联的爱",
+        "releaseDays": 570,
+        "isPreview": false,
+        "sessionSharePercent": 0.01
+      },
+      {
+        "id": "05100132024",
+        "title": "沙丘2",
+        "releaseDays": 1008,
+        "isPreview": false,
+        "sessionSharePercent": 1.02
+      },
+      {
+        "id": "05101802026",
+        "title": "珠穆朗玛：云中彼岸",
+        "releaseDays": 35,
+        "isPreview": false,
+        "sessionSharePercent": 1.71
+      },
+      {
+        "id": "00101510026",
+        "title": "四渡",
+        "releaseDays": 168,
+        "isPreview": false,
+        "sessionSharePercent": 0.12
+      },
+      {
+        "id": "00104782025",
+        "title": "勇敢女孩合唱团",
+        "releaseDays": 52,
+        "isPreview": false,
+        "sessionSharePercent": 0.13
+      },
+      {
+        "id": "00104562024",
+        "title": "西游记之真假美猴王",
+        "releaseDays": 6,
+        "isPreview": false,
+        "sessionSharePercent": 2.64
+      },
+      {
+        "id": "00103982025",
+        "title": "试探",
+        "releaseDays": 20,
+        "isPreview": false,
+        "sessionSharePercent": 0.29
+      },
+      {
+        "id": "00105912025",
+        "title": "我的身后是祖国",
+        "releaseDays": 16,
+        "isPreview": false,
+        "sessionSharePercent": 0.15
+      },
+      {
+        "id": "00101560026",
+        "title": "密档",
+        "releaseDays": 105,
+        "isPreview": false,
+        "sessionSharePercent": 0.04
+      },
+      {
+        "id": "00101042024",
+        "title": "火拼",
+        "releaseDays": 6,
+        "isPreview": false,
+        "sessionSharePercent": 1.47
+      },
+      {
+        "id": "05102020026",
+        "title": "蛛楼",
+        "releaseDays": 7,
+        "isPreview": false,
+        "sessionSharePercent": 1.57
+      },
+      {
+        "id": "00101780026",
+        "title": "请不走的门神",
+        "releaseDays": 6,
+        "isPreview": false,
+        "sessionSharePercent": 1.23
+      },
+      {
+        "id": "07802072019",
+        "title": "海上钢琴师",
+        "releaseDays": 2583,
+        "isPreview": false,
+        "sessionSharePercent": 0.26
+      },
+      {
+        "id": "05102060026",
+        "title": "目击者约瑟芬",
+        "releaseDays": 7,
+        "isPreview": false,
+        "sessionSharePercent": 0.85
+      },
+      {
+        "id": "00100071026",
+        "title": "八仙！",
+        "releaseDays": 146,
+        "isPreview": false,
+        "sessionSharePercent": 0.85
+      },
+      {
+        "id": "05100872021",
+        "title": "沙丘",
+        "releaseDays": 1876,
+        "isPreview": false,
+        "sessionSharePercent": 0.41
+      },
+      {
+        "id": "05101180026",
+        "title": "奥德赛",
+        "releaseDays": 119,
+        "isPreview": false,
+        "sessionSharePercent": 0.35
+      },
+      {
+        "id": "00101160026",
+        "title": "老师您辛苦了",
+        "releaseDays": 89,
+        "isPreview": false,
+        "sessionSharePercent": 0.02
+      },
+      {
+        "id": "05102010026",
+        "title": "编个丈夫",
+        "releaseDays": 6,
+        "isPreview": false,
+        "sessionSharePercent": 0.72
+      },
+      {
+        "id": "00102820026",
+        "title": "武汉任务",
+        "releaseDays": 53,
+        "isPreview": false,
+        "sessionSharePercent": 0.01
+      },
+      {
+        "id": "00100780026",
+        "title": "指尖谋杀",
+        "releaseDays": 13,
+        "isPreview": false,
+        "sessionSharePercent": 0.59
+      },
+      {
+        "id": "00107232018",
+        "title": "悲伤逆流成河",
+        "releaseDays": 3003,
+        "isPreview": false,
+        "sessionSharePercent": 0.51
+      },
+      {
+        "id": "00103450026",
+        "title": "突破腊子口",
+        "releaseDays": 14,
+        "isPreview": false,
+        "sessionSharePercent": 0.06
+      },
+      {
+        "id": "00102952024",
+        "title": "熊孩子·探险熊兵",
+        "releaseDays": 454,
+        "isPreview": false,
+        "sessionSharePercent": 0.01
+      },
+      {
+        "id": "00106142024",
+        "title": "不可逾越",
+        "releaseDays": -128,
+        "isPreview": true,
+        "sessionSharePercent": 0.02
+      },
+      {
+        "id": "00001580026",
+        "title": "2026年全国艺联“风格万相·中外经典影片展”",
+        "releaseDays": 43,
+        "isPreview": false,
+        "sessionSharePercent": 0.04
+      },
+      {
+        "id": "00103080026",
+        "title": "空枪",
+        "releaseDays": 114,
+        "isPreview": false,
+        "sessionSharePercent": 0.49
+      },
+      {
+        "id": "07502040026",
+        "title": "戴高乐之战：淬炼时代",
+        "releaseDays": -1,
+        "isPreview": true,
+        "sessionSharePercent": 0.45
+      },
+      {
+        "id": "00103942025",
+        "title": "感恩号•大篷车",
+        "releaseDays": 35,
+        "isPreview": false,
+        "sessionSharePercent": 0.01
+      },
+      {
+        "id": "00102970026",
+        "title": "佟佟的异想世界",
+        "releaseDays": 14,
+        "isPreview": false,
+        "sessionSharePercent": 0.01
+      },
+      {
+        "id": "05101120026",
+        "title": "痴迷",
+        "releaseDays": 140,
+        "isPreview": false,
+        "sessionSharePercent": 0.17
+      },
+      {
+        "id": "00100630026",
+        "title": "黑楼凶魂",
+        "releaseDays": 7,
+        "isPreview": false,
+        "sessionSharePercent": 0.19
+      },
+      {
+        "id": "00101270026",
+        "title": "追光者",
+        "releaseDays": 79,
+        "isPreview": false,
+        "sessionSharePercent": 0.02
+      },
+      {
+        "id": "00102000026",
+        "title": "金哲",
+        "releaseDays": 21,
+        "isPreview": false,
+        "sessionSharePercent": 0.06
+      },
+      {
+        "id": "00104942025",
+        "title": "幸福事多",
+        "releaseDays": -2,
+        "isPreview": true,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00104152014",
+        "title": "细菌大作战",
+        "releaseDays": 4489,
+        "isPreview": false,
+        "sessionSharePercent": 0.01
+      },
+      {
+        "id": "00101360026",
+        "title": "马兰花开的声音",
+        "releaseDays": 16,
+        "isPreview": false,
+        "sessionSharePercent": 0.05
+      },
+      {
+        "id": "00103592024",
+        "title": "清气满乾坤",
+        "releaseDays": 33,
+        "isPreview": false,
+        "sessionSharePercent": 0.01
+      },
+      {
+        "id": "07500432025",
+        "title": "时间里的爱人",
+        "releaseDays": 13,
+        "isPreview": false,
+        "sessionSharePercent": 0.13
+      },
+      {
+        "id": "00104362025",
+        "title": "愤怒的老虎",
+        "releaseDays": 49,
+        "isPreview": false,
+        "sessionSharePercent": 0.01
+      },
+      {
+        "id": "00101130026",
+        "title": "梦寻苏毗女儿国",
+        "releaseDays": 38,
+        "isPreview": false,
+        "sessionSharePercent": 0.01
+      },
+      {
+        "id": "00100302026",
+        "title": "象行记",
+        "releaseDays": 49,
+        "isPreview": false,
+        "sessionSharePercent": 0.01
+      },
+      {
+        "id": "07501631026",
+        "title": "小羊肖恩3：怪兽来袭",
+        "releaseDays": 48,
+        "isPreview": false,
+        "sessionSharePercent": 0.1
+      },
+      {
+        "id": "00103092025",
+        "title": "顾炎武",
+        "releaseDays": 10,
+        "isPreview": false,
+        "sessionSharePercent": 0.08
+      },
+      {
+        "id": "00106212025",
+        "title": "登月（第一部）",
+        "releaseDays": 231,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00100211026",
+        "title": "小猪佩奇·完美假期",
+        "releaseDays": 71,
+        "isPreview": false,
+        "sessionSharePercent": 0.1
+      },
+      {
+        "id": "00103422025",
+        "title": "遥远的普若岗日",
+        "releaseDays": 360,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00104802025",
+        "title": "无可替代的你",
+        "releaseDays": 30,
+        "isPreview": false,
+        "sessionSharePercent": 0.09
+      },
+      {
+        "id": "00101460026",
+        "title": "我没错！",
+        "releaseDays": 27,
+        "isPreview": false,
+        "sessionSharePercent": 0.14
+      },
+      {
+        "id": "00106172025",
+        "title": "爷爷奶奶那些事",
+        "releaseDays": 31,
+        "isPreview": false,
+        "sessionSharePercent": 0.01
+      },
+      {
+        "id": "04101310026",
+        "title": "生日快乐",
+        "releaseDays": 49,
+        "isPreview": false,
+        "sessionSharePercent": 0.05
+      },
+      {
+        "id": "00102612025",
+        "title": "凤凰山下·词",
+        "releaseDays": 13,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00102170026",
+        "title": "火焰驹（戏曲 秦腔）",
+        "releaseDays": 55,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00105632024",
+        "title": "世界日出时",
+        "releaseDays": 13,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00105952025",
+        "title": "心迷宫之三重罪",
+        "releaseDays": 34,
+        "isPreview": false,
+        "sessionSharePercent": 0.06
+      },
+      {
+        "id": "00100111026",
+        "title": "三国第一部：争洛阳",
+        "releaseDays": 154,
+        "isPreview": false,
+        "sessionSharePercent": 0.03
+      },
+      {
+        "id": "00100232026",
+        "title": "喂喂喂，足球队",
+        "releaseDays": 57,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00101612023",
+        "title": "一生交给党",
+        "releaseDays": 862,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00105022020",
+        "title": "余生有你",
+        "releaseDays": 7,
+        "isPreview": false,
+        "sessionSharePercent": 0.03
+      },
+      {
+        "id": "00100460026",
+        "title": "平安的女儿",
+        "releaseDays": 114,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00100870026",
+        "title": "手捧繁星",
+        "releaseDays": 35,
+        "isPreview": false,
+        "sessionSharePercent": 0.01
+      },
+      {
+        "id": "00102130026",
+        "title": "民宿惊魂",
+        "releaseDays": 41,
+        "isPreview": false,
+        "sessionSharePercent": 0.04
+      },
+      {
+        "id": "00105882024",
+        "title": "彩色的明天",
+        "releaseDays": 12,
+        "isPreview": false,
+        "sessionSharePercent": 0.01
+      },
+      {
+        "id": "00108642023",
+        "title": "二十四味",
+        "releaseDays": 14,
+        "isPreview": false,
+        "sessionSharePercent": 0.04
+      },
+      {
+        "id": "00102550026",
+        "title": "重生2",
+        "releaseDays": 69,
+        "isPreview": false,
+        "sessionSharePercent": 0.02
+      },
+      {
+        "id": "00103350026",
+        "title": "长大的儿童",
+        "releaseDays": 25,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00101662023",
+        "title": "蔓延",
+        "releaseDays": 7,
+        "isPreview": false,
+        "sessionSharePercent": 0.04
+      },
+      {
+        "id": "00102930026",
+        "title": "阴阳路惊魂",
+        "releaseDays": 42,
+        "isPreview": false,
+        "sessionSharePercent": 0.03
+      },
+      {
+        "id": "05101450026",
+        "title": "疾速追杀",
+        "releaseDays": 42,
+        "isPreview": false,
+        "sessionSharePercent": 0.03
+      },
+      {
+        "id": "05101781026",
+        "title": "戴帽子的猫",
+        "releaseDays": 35,
+        "isPreview": false,
+        "sessionSharePercent": 0.02
+      },
+      {
+        "id": "00103902025",
+        "title": "我们仅有一次的人生",
+        "releaseDays": 34,
+        "isPreview": false,
+        "sessionSharePercent": 0.03
+      },
+      {
+        "id": "00106372025",
+        "title": "夫妻一场",
+        "releaseDays": 28,
+        "isPreview": false,
+        "sessionSharePercent": 0.01
+      },
+      {
+        "id": "00104592025",
+        "title": "北回归线以北",
+        "releaseDays": 168,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "16801910026",
+        "title": "七犬特攻·沙漠惊天",
+        "releaseDays": 13,
+        "isPreview": false,
+        "sessionSharePercent": 0.01
+      },
+      {
+        "id": "07400182023",
+        "title": "野性非洲",
+        "releaseDays": 20798,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00106342025",
+        "title": "那山那水",
+        "releaseDays": 118,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00301771026",
+        "title": "霹雳英雄：素还真",
+        "releaseDays": 21,
+        "isPreview": false,
+        "sessionSharePercent": 0.02
+      },
+      {
+        "id": "00101722024",
+        "title": "像风一样自由",
+        "releaseDays": 14,
+        "isPreview": false,
+        "sessionSharePercent": 0.01
+      },
+      {
+        "id": "00102022025",
+        "title": "乌龙镇",
+        "releaseDays": 13,
+        "isPreview": false,
+        "sessionSharePercent": 0.01
+      },
+      {
+        "id": "05101130026",
+        "title": "杀死比尔：血色全传",
+        "releaseDays": 98,
+        "isPreview": false,
+        "sessionSharePercent": 0.01
+      },
+      {
+        "id": "00102920026",
+        "title": "凝脂手",
+        "releaseDays": 77,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00102702025",
+        "title": "南京照相馆",
+        "releaseDays": 504,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00106022025",
+        "title": "循环街区",
+        "releaseDays": 14,
+        "isPreview": false,
+        "sessionSharePercent": 0.02
+      },
+      {
+        "id": "00103542025",
+        "title": "牛来",
+        "releaseDays": 128,
+        "isPreview": false,
+        "sessionSharePercent": 0.01
+      },
+      {
+        "id": "00102162020",
+        "title": "拨浪鼓咚咚响",
+        "releaseDays": 1385,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00102222024",
+        "title": "我的世界没有我",
+        "releaseDays": 379,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00105392021",
+        "title": "以法之名",
+        "releaseDays": 1631,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00301870026",
+        "title": "深度安静",
+        "releaseDays": 22,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00104792024",
+        "title": "一个夜晚与三个夏天",
+        "releaseDays": 59,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00102962024",
+        "title": "落凡尘",
+        "releaseDays": 882,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00106352025",
+        "title": "红孩儿火焰山之王",
+        "releaseDays": 77,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00102992019",
+        "title": "超级的我",
+        "releaseDays": 2072,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00101912025",
+        "title": "唐宫夜宴",
+        "releaseDays": 507,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00104992024",
+        "title": "谢谢你的包容",
+        "releaseDays": 27,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00105812024",
+        "title": "乡归",
+        "releaseDays": 34,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00101382017",
+        "title": "谢瑶环（戏曲）",
+        "releaseDays": 3521,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00201372025",
+        "title": "笑傲江湖2：东方不败",
+        "releaseDays": 42,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00103762025",
+        "title": "一朵山花别样红",
+        "releaseDays": 35,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00103222015",
+        "title": "夏洛特烦恼",
+        "releaseDays": 4090,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00106262021",
+        "title": "爱情神话",
+        "releaseDays": 1813,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00100141026",
+        "title": "三星堆：未来往事",
+        "releaseDays": 49,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00105352025",
+        "title": "人生风景",
+        "releaseDays": 20,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00100244026",
+        "title": "生死传令",
+        "releaseDays": 20798,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00101990026",
+        "title": "偷偷藏不住",
+        "releaseDays": -2,
+        "isPreview": true,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00100171026",
+        "title": "去你的岛",
+        "releaseDays": 126,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "05101101026",
+        "title": "汪汪队立大功大电影3：勇闯恐龙岛",
+        "releaseDays": 125,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00104702024",
+        "title": "好东西",
+        "releaseDays": 749,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "05102130026",
+        "title": "复仇者联盟5",
+        "releaseDays": -6,
+        "isPreview": true,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00100311962",
+        "title": "碧玉簪",
+        "releaseDays": 23689,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      },
+      {
+        "id": "00105732025",
+        "title": "正义必胜",
+        "releaseDays": 99,
+        "isPreview": false,
+        "sessionSharePercent": 0
+      }
+    ]
   }
 }
