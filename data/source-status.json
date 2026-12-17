@@ -1,48 +1,48 @@
 {
-  "generatedAt": "2026-12-16T13:25:28.636Z",
+  "generatedAt": "2026-12-17T08:21:49.948Z",
   "sources": {
     "douban": {
-      "live": 1,
-      "cached": 122,
-      "unavailable": 136,
+      "live": 0,
+      "cached": 123,
+      "unavailable": 137,
       "estimated": 0,
-      "total": 259
+      "total": 260
     },
     "mtime": {
-      "live": 64,
-      "cached": 0,
+      "live": 37,
+      "cached": 28,
       "unavailable": 195,
-      "estimated": 15,
-      "total": 259
+      "estimated": 16,
+      "total": 260
     },
     "maoyan": {
       "live": 100,
       "cached": 1,
-      "unavailable": 158,
+      "unavailable": 159,
       "estimated": 0,
-      "total": 259
+      "total": 260
     },
     "taopiaopiao": {
       "live": 28,
       "cached": 48,
-      "unavailable": 183,
+      "unavailable": 184,
       "estimated": 0,
-      "total": 259
+      "total": 260
     }
   },
   "catalog": {
-    "current": 13,
-    "limited": 91,
-    "archived": 155,
-    "autoDiscovered": 250,
-    "total": 259
+    "current": 14,
+    "limited": 90,
+    "archived": 156,
+    "autoDiscovered": 251,
+    "total": 260
   },
   "screeningSource": {
     "url": "https://zgdypf.zgdypw.cn/box",
     "status": "live",
-    "checkedAt": "2026-12-16T13:47:04.747Z",
-    "updatedAt": "2026-12-16T13:47:08.973Z",
-    "date": "2026-12-16",
+    "checkedAt": "2026-12-17T08:52:45.761Z",
+    "updatedAt": "2026-12-17T08:52:47.245Z",
+    "date": "2026-12-17",
     "minimumSessionSharePercent": 0.1
   }
 }
