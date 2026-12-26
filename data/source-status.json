@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:56:38.535Z",
+  "generatedAt": "2026-12-26T08:35:28.494Z",
   "sources": {
     "douban": {
       "live": 0,
@@ -31,18 +31,18 @@
     }
   },
   "catalog": {
-    "current": 25,
-    "limited": 100,
-    "archived": 147,
+    "current": 27,
+    "limited": 106,
+    "archived": 139,
     "autoDiscovered": 263,
     "total": 272
   },
   "screeningSource": {
     "url": "https://zgdypf.zgdypw.cn/box",
     "status": "live",
-    "checkedAt": "2026-12-25T09:21:04.371Z",
-    "updatedAt": "2026-12-25T09:21:07.280Z",
-    "date": "2026-12-25",
+    "checkedAt": "2026-12-26T08:59:41.056Z",
+    "updatedAt": "2026-12-26T08:59:43.249Z",
+    "date": "2026-12-26",
     "minimumSessionSharePercent": 0.1
   }
 }
